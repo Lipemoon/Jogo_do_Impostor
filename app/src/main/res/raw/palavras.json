@@ -1,0 +1,7302 @@
+[
+  {
+    "id": 1,
+    "palavra": "Palmeiras",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 2,
+    "palavra": "Flamengo",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 3,
+    "palavra": "Corinthians",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 4,
+    "palavra": "São Paulo",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 5,
+    "palavra": "Santos",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 6,
+    "palavra": "Cruzeiro",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 7,
+    "palavra": "Atlético-MG",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 8,
+    "palavra": "Grêmio",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 9,
+    "palavra": "Internacional",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 10,
+    "palavra": "Vasco",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 11,
+    "palavra": "Fluminense",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 12,
+    "palavra": "Botafogo",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 13,
+    "palavra": "Bahia",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 14,
+    "palavra": "Vitória",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 15,
+    "palavra": "Sport",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 16,
+    "palavra": "Ceará",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 17,
+    "palavra": "Fortaleza",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 18,
+    "palavra": "Athletico-PR",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 19,
+    "palavra": "Coritiba",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 20,
+    "palavra": "Goiás",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 21,
+    "palavra": "Barcelona",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 22,
+    "palavra": "Real Madrid",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 23,
+    "palavra": "PSG",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 24,
+    "palavra": "Boca Juniors",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 25,
+    "palavra": "River Plate",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 26,
+    "palavra": "Benfica",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 27,
+    "palavra": "Porto",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 28,
+    "palavra": "Sporting",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 29,
+    "palavra": "Juventus",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 30,
+    "palavra": "Milan",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 31,
+    "palavra": "Inter de Milão",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 32,
+    "palavra": "Roma",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 33,
+    "palavra": "Napoli",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 34,
+    "palavra": "Arsenal",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 35,
+    "palavra": "Chelsea",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 36,
+    "palavra": "Liverpool",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 37,
+    "palavra": "Manchester United",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 38,
+    "palavra": "Manchester City",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 39,
+    "palavra": "Tottenham",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 40,
+    "palavra": "Bayern de Munique",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 41,
+    "palavra": "Borussia Dortmund",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 42,
+    "palavra": "Ajax",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 43,
+    "palavra": "PSV",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 44,
+    "palavra": "Galatasaray",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 45,
+    "palavra": "Fenerbahçe",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 46,
+    "palavra": "Besiktas",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 47,
+    "palavra": "Olympiacos",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 48,
+    "palavra": "Panathinaikos",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 49,
+    "palavra": "Bayer Leverkusen",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 50,
+    "palavra": "Schalke 04",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 51,
+    "palavra": "Aston Villa",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 52,
+    "palavra": "Everton",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 53,
+    "palavra": "West Ham",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 54,
+    "palavra": "Leicester",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 55,
+    "palavra": "Wolverhampton",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 56,
+    "palavra": "Sevilla",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 57,
+    "palavra": "Valencia",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 58,
+    "palavra": "Atlético de Madrid",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 59,
+    "palavra": "Villarreal",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 60,
+    "palavra": "Real Sociedad",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 61,
+    "palavra": "Athletic Bilbao",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 62,
+    "palavra": "Betis",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 63,
+    "palavra": "Celta de Vigo",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 64,
+    "palavra": "Lazio",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 65,
+    "palavra": "Fiorentina",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 66,
+    "palavra": "Torino",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 67,
+    "palavra": "Atalanta",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 68,
+    "palavra": "Sampdoria",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 69,
+    "palavra": "Genoa",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 70,
+    "palavra": "Bologna",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 71,
+    "palavra": "Corinthians Alagoano",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 72,
+    "palavra": "Sampaio Corrêa",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 73,
+    "palavra": "Juventude",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 74,
+    "palavra": "Criciúma",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 75,
+    "palavra": "Chapecoense",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 76,
+    "palavra": "Guarani",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 77,
+    "palavra": "Ponte Preta",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 78,
+    "palavra": "América-MG",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 79,
+    "palavra": "Santa Cruz",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 80,
+    "palavra": "Náutico",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 81,
+    "palavra": "Paysandu",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 82,
+    "palavra": "Remo",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 83,
+    "palavra": "Cruzeiro-AL",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 84,
+    "palavra": "Avaí",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 85,
+    "palavra": "Figueirense",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 86,
+    "palavra": "Joinville",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 87,
+    "palavra": "Paraná Clube",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 88,
+    "palavra": "Bragantino",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 89,
+    "palavra": "Ituano",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 90,
+    "palavra": "Paulista",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 91,
+    "palavra": "Santo André",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 92,
+    "palavra": "São Caetano",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 93,
+    "palavra": "Vila Nova",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 94,
+    "palavra": "Atlético-GO",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 95,
+    "palavra": "Brasil de Pelotas",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 96,
+    "palavra": "Operário-PR",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 97,
+    "palavra": "CRB",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 98,
+    "palavra": "CSA",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 99,
+    "palavra": "Tombense",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 100,
+    "palavra": "Novorizontino",
+    "categoria": "Time de futebol"
+  },
+  {
+    "id": 101,
+    "palavra": "Brasil",
+    "categoria": "País"
+  },
+  {
+    "id": 102,
+    "palavra": "Argentina",
+    "categoria": "País"
+  },
+  {
+    "id": 103,
+    "palavra": "Chile",
+    "categoria": "País"
+  },
+  {
+    "id": 104,
+    "palavra": "Uruguai",
+    "categoria": "País"
+  },
+  {
+    "id": 105,
+    "palavra": "Paraguai",
+    "categoria": "País"
+  },
+  {
+    "id": 106,
+    "palavra": "Peru",
+    "categoria": "País"
+  },
+  {
+    "id": 107,
+    "palavra": "Colômbia",
+    "categoria": "País"
+  },
+  {
+    "id": 108,
+    "palavra": "Equador",
+    "categoria": "País"
+  },
+  {
+    "id": 109,
+    "palavra": "Venezuela",
+    "categoria": "País"
+  },
+  {
+    "id": 110,
+    "palavra": "Bolívia",
+    "categoria": "País"
+  },
+  {
+    "id": 111,
+    "palavra": "Estados Unidos",
+    "categoria": "País"
+  },
+  {
+    "id": 112,
+    "palavra": "Canadá",
+    "categoria": "País"
+  },
+  {
+    "id": 113,
+    "palavra": "México",
+    "categoria": "País"
+  },
+  {
+    "id": 114,
+    "palavra": "França",
+    "categoria": "País"
+  },
+  {
+    "id": 115,
+    "palavra": "Espanha",
+    "categoria": "País"
+  },
+  {
+    "id": 116,
+    "palavra": "Portugal",
+    "categoria": "País"
+  },
+  {
+    "id": 117,
+    "palavra": "Itália",
+    "categoria": "País"
+  },
+  {
+    "id": 118,
+    "palavra": "Alemanha",
+    "categoria": "País"
+  },
+  {
+    "id": 119,
+    "palavra": "Reino Unido",
+    "categoria": "País"
+  },
+  {
+    "id": 120,
+    "palavra": "Irlanda",
+    "categoria": "País"
+  },
+  {
+    "id": 121,
+    "palavra": "Holanda",
+    "categoria": "País"
+  },
+  {
+    "id": 122,
+    "palavra": "Bélgica",
+    "categoria": "País"
+  },
+  {
+    "id": 123,
+    "palavra": "Suíça",
+    "categoria": "País"
+  },
+  {
+    "id": 124,
+    "palavra": "Áustria",
+    "categoria": "País"
+  },
+  {
+    "id": 125,
+    "palavra": "Suécia",
+    "categoria": "País"
+  },
+  {
+    "id": 126,
+    "palavra": "Noruega",
+    "categoria": "País"
+  },
+  {
+    "id": 127,
+    "palavra": "Dinamarca",
+    "categoria": "País"
+  },
+  {
+    "id": 128,
+    "palavra": "Finlândia",
+    "categoria": "País"
+  },
+  {
+    "id": 129,
+    "palavra": "Polônia",
+    "categoria": "País"
+  },
+  {
+    "id": 130,
+    "palavra": "Grécia",
+    "categoria": "País"
+  },
+  {
+    "id": 131,
+    "palavra": "Rússia",
+    "categoria": "País"
+  },
+  {
+    "id": 132,
+    "palavra": "China",
+    "categoria": "País"
+  },
+  {
+    "id": 133,
+    "palavra": "Japão",
+    "categoria": "País"
+  },
+  {
+    "id": 134,
+    "palavra": "Coreia do Sul",
+    "categoria": "País"
+  },
+  {
+    "id": 135,
+    "palavra": "Índia",
+    "categoria": "País"
+  },
+  {
+    "id": 136,
+    "palavra": "Austrália",
+    "categoria": "País"
+  },
+  {
+    "id": 137,
+    "palavra": "Nova Zelândia",
+    "categoria": "País"
+  },
+  {
+    "id": 138,
+    "palavra": "Egito",
+    "categoria": "País"
+  },
+  {
+    "id": 139,
+    "palavra": "África do Sul",
+    "categoria": "País"
+  },
+  {
+    "id": 140,
+    "palavra": "Marrocos",
+    "categoria": "País"
+  },
+  {
+    "id": 141,
+    "palavra": "Angola",
+    "categoria": "País"
+  },
+  {
+    "id": 142,
+    "palavra": "Moçambique",
+    "categoria": "País"
+  },
+  {
+    "id": 143,
+    "palavra": "Nigéria",
+    "categoria": "País"
+  },
+  {
+    "id": 144,
+    "palavra": "Gana",
+    "categoria": "País"
+  },
+  {
+    "id": 145,
+    "palavra": "Senegal",
+    "categoria": "País"
+  },
+  {
+    "id": 146,
+    "palavra": "Egito",
+    "categoria": "País"
+  },
+  {
+    "id": 147,
+    "palavra": "Turquia",
+    "categoria": "País"
+  },
+  {
+    "id": 148,
+    "palavra": "Israel",
+    "categoria": "País"
+  },
+  {
+    "id": 149,
+    "palavra": "Arábia Saudita",
+    "categoria": "País"
+  },
+  {
+    "id": 150,
+    "palavra": "Emirados Árabes",
+    "categoria": "País"
+  },
+  {
+    "id": 151,
+    "palavra": "Tailândia",
+    "categoria": "País"
+  },
+  {
+    "id": 152,
+    "palavra": "Vietnã",
+    "categoria": "País"
+  },
+  {
+    "id": 153,
+    "palavra": "Indonésia",
+    "categoria": "País"
+  },
+  {
+    "id": 154,
+    "palavra": "Filipinas",
+    "categoria": "País"
+  },
+  {
+    "id": 155,
+    "palavra": "Singapura",
+    "categoria": "País"
+  },
+  {
+    "id": 156,
+    "palavra": "Malásia",
+    "categoria": "País"
+  },
+  {
+    "id": 157,
+    "palavra": "Paquistão",
+    "categoria": "País"
+  },
+  {
+    "id": 158,
+    "palavra": "Irã",
+    "categoria": "País"
+  },
+  {
+    "id": 159,
+    "palavra": "Iraque",
+    "categoria": "País"
+  },
+  {
+    "id": 160,
+    "palavra": "Afeganistão",
+    "categoria": "País"
+  },
+  {
+    "id": 161,
+    "palavra": "Cuba",
+    "categoria": "País"
+  },
+  {
+    "id": 162,
+    "palavra": "Jamaica",
+    "categoria": "País"
+  },
+  {
+    "id": 163,
+    "palavra": "Haiti",
+    "categoria": "País"
+  },
+  {
+    "id": 164,
+    "palavra": "República Dominicana",
+    "categoria": "País"
+  },
+  {
+    "id": 165,
+    "palavra": "Porto Rico",
+    "categoria": "País"
+  },
+  {
+    "id": 166,
+    "palavra": "Costa Rica",
+    "categoria": "País"
+  },
+  {
+    "id": 167,
+    "palavra": "Panamá",
+    "categoria": "País"
+  },
+  {
+    "id": 168,
+    "palavra": "Guatemala",
+    "categoria": "País"
+  },
+  {
+    "id": 169,
+    "palavra": "Honduras",
+    "categoria": "País"
+  },
+  {
+    "id": 170,
+    "palavra": "El Salvador",
+    "categoria": "País"
+  },
+  {
+    "id": 171,
+    "palavra": "Nicarágua",
+    "categoria": "País"
+  },
+  {
+    "id": 172,
+    "palavra": "Ucrânia",
+    "categoria": "País"
+  },
+  {
+    "id": 173,
+    "palavra": "Romênia",
+    "categoria": "País"
+  },
+  {
+    "id": 174,
+    "palavra": "Bulgária",
+    "categoria": "País"
+  },
+  {
+    "id": 175,
+    "palavra": "Hungria",
+    "categoria": "País"
+  },
+  {
+    "id": 176,
+    "palavra": "República Tcheca",
+    "categoria": "País"
+  },
+  {
+    "id": 177,
+    "palavra": "Eslováquia",
+    "categoria": "País"
+  },
+  {
+    "id": 178,
+    "palavra": "Croácia",
+    "categoria": "País"
+  },
+  {
+    "id": 179,
+    "palavra": "Sérvia",
+    "categoria": "País"
+  },
+  {
+    "id": 180,
+    "palavra": "Bósnia",
+    "categoria": "País"
+  },
+  {
+    "id": 181,
+    "palavra": "Islândia",
+    "categoria": "País"
+  },
+  {
+    "id": 182,
+    "palavra": "Groenlândia",
+    "categoria": "País"
+  },
+  {
+    "id": 183,
+    "palavra": "Estônia",
+    "categoria": "País"
+  },
+  {
+    "id": 184,
+    "palavra": "Letônia",
+    "categoria": "País"
+  },
+  {
+    "id": 185,
+    "palavra": "Lituânia",
+    "categoria": "País"
+  },
+  {
+    "id": 186,
+    "palavra": "Armênia",
+    "categoria": "País"
+  },
+  {
+    "id": 187,
+    "palavra": "Cazaquistão",
+    "categoria": "País"
+  },
+  {
+    "id": 188,
+    "palavra": "Geórgia",
+    "categoria": "País"
+  },
+  {
+    "id": 189,
+    "palavra": "Mongólia",
+    "categoria": "País"
+  },
+  {
+    "id": 190,
+    "palavra": "Nepal",
+    "categoria": "País"
+  },
+  {
+    "id": 191,
+    "palavra": "Camboja",
+    "categoria": "País"
+  },
+  {
+    "id": 192,
+    "palavra": "Mianmar",
+    "categoria": "País"
+  },
+  {
+    "id": 193,
+    "palavra": "Sri Lanka",
+    "categoria": "País"
+  },
+  {
+    "id": 194,
+    "palavra": "Maldivas",
+    "categoria": "País"
+  },
+  {
+    "id": 195,
+    "palavra": "Fiji",
+    "categoria": "País"
+  },
+  {
+    "id": 196,
+    "palavra": "Samoa",
+    "categoria": "País"
+  },
+  {
+    "id": 197,
+    "palavra": "Tonga",
+    "categoria": "País"
+  },
+  {
+    "id": 198,
+    "palavra": "Quênia",
+    "categoria": "País"
+  },
+  {
+    "id": 199,
+    "palavra": "Tanzânia",
+    "categoria": "País"
+  },
+  {
+    "id": 200,
+    "palavra": "Madagascar",
+    "categoria": "País"
+  },
+  {
+    "id": 201,
+    "palavra": "Telefone",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 202,
+    "palavra": "Relógio",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 203,
+    "palavra": "Travesseiro",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 204,
+    "palavra": "Copo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 205,
+    "palavra": "Garfo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 206,
+    "palavra": "Faca",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 207,
+    "palavra": "Colher",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 208,
+    "palavra": "Prato",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 209,
+    "palavra": "Cadeira",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 210,
+    "palavra": "Mesa",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 211,
+    "palavra": "Sofá",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 212,
+    "palavra": "Televisão",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 213,
+    "palavra": "Computador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 214,
+    "palavra": "Mouse",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 215,
+    "palavra": "Celular",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 216,
+    "palavra": "Caderno",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 217,
+    "palavra": "Caneta",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 218,
+    "palavra": "Lápis",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 219,
+    "palavra": "Borracha",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 220,
+    "palavra": "Régua",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 221,
+    "palavra": "Tesoura",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 222,
+    "palavra": "Mochila",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 223,
+    "palavra": "Carteira",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 224,
+    "palavra": "Chave",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 225,
+    "palavra": "Porta",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 226,
+    "palavra": "Janela",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 227,
+    "palavra": "Espelho",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 228,
+    "palavra": "Pente",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 229,
+    "palavra": "Escova",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 230,
+    "palavra": "Sabonete",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 231,
+    "palavra": "Toalha",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 232,
+    "palavra": "Shampoo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 233,
+    "palavra": "Perfume",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 234,
+    "palavra": "Sapato",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 235,
+    "palavra": "Meia",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 236,
+    "palavra": "Camisa",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 237,
+    "palavra": "Calça",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 238,
+    "palavra": "Casaco",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 239,
+    "palavra": "Chapéu",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 240,
+    "palavra": "Óculos",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 241,
+    "palavra": "Guarda-chuva",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 242,
+    "palavra": "Secador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 243,
+    "palavra": "Chapinha",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 244,
+    "palavra": "Ventilador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 245,
+    "palavra": "Ar-condicionado",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 246,
+    "palavra": "Geladeira",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 247,
+    "palavra": "Fogão",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 248,
+    "palavra": "Microondas",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 249,
+    "palavra": "Liquidificador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 250,
+    "palavra": "Panela",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 251,
+    "palavra": "Bule",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 252,
+    "palavra": "Xícara",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 253,
+    "palavra": "Garrafa",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 254,
+    "palavra": "Lixeira",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 255,
+    "palavra": "Vassoura",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 256,
+    "palavra": "Rodo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 257,
+    "palavra": "Balde",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 258,
+    "palavra": "Aspirador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 259,
+    "palavra": "Ferro",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 260,
+    "palavra": "Tábua",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 261,
+    "palavra": "Abajur",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 262,
+    "palavra": "Lanterna",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 263,
+    "palavra": "Pilha",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 264,
+    "palavra": "Controle",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 265,
+    "palavra": "Videogame",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 266,
+    "palavra": "Fone",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 267,
+    "palavra": "Câmera",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 268,
+    "palavra": "Impressora",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 269,
+    "palavra": "Teclado",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 270,
+    "palavra": "Monitor",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 271,
+    "palavra": "Cabo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 272,
+    "palavra": "Roteador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 273,
+    "palavra": "Mala",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 274,
+    "palavra": "Bolsa",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 275,
+    "palavra": "Cinto",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 276,
+    "palavra": "Brinco",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 277,
+    "palavra": "Anel",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 278,
+    "palavra": "Colar",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 279,
+    "palavra": "Relógio",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 280,
+    "palavra": "Pulseira",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 281,
+    "palavra": "Martelo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 282,
+    "palavra": "Prego",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 283,
+    "palavra": "Chave de fenda",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 284,
+    "palavra": "Parafuso",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 285,
+    "palavra": "Alicate",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 286,
+    "palavra": "Furadeira",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 287,
+    "palavra": "Serrote",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 288,
+    "palavra": "Trena",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 289,
+    "palavra": "Pincel",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 290,
+    "palavra": "Rolo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 291,
+    "palavra": "Fita",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 292,
+    "palavra": "Durex",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 293,
+    "palavra": "Cola",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 294,
+    "palavra": "Clipe",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 295,
+    "palavra": "Grampeador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 296,
+    "palavra": "Perfurador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 297,
+    "palavra": "Pasta",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 298,
+    "palavra": "Estojo",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 299,
+    "palavra": "Apontador",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 300,
+    "palavra": "Giz",
+    "categoria": "Objetos"
+  },
+  {
+    "id": 301,
+    "palavra": "Padaria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 302,
+    "palavra": "Farmácia",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 303,
+    "palavra": "Supermercado",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 304,
+    "palavra": "Açougue",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 305,
+    "palavra": "Restaurante",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 306,
+    "palavra": "Pizzaria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 307,
+    "palavra": "Lanchonete",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 308,
+    "palavra": "Sorveteria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 309,
+    "palavra": "Hospital",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 310,
+    "palavra": "Escola",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 311,
+    "palavra": "Igreja",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 312,
+    "palavra": "Banco",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 313,
+    "palavra": "Correios",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 314,
+    "palavra": "Shopping",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 315,
+    "palavra": "Cinema",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 316,
+    "palavra": "Teatro",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 317,
+    "palavra": "Estádio",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 318,
+    "palavra": "Museu",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 319,
+    "palavra": "Biblioteca",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 320,
+    "palavra": "Clube",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 321,
+    "palavra": "Academia",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 322,
+    "palavra": "Salão",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 323,
+    "palavra": "Barbearia",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 324,
+    "palavra": "Oficina",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 325,
+    "palavra": "Posto",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 326,
+    "palavra": "Lavanderia",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 327,
+    "palavra": "Borracharia",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 328,
+    "palavra": "Floricultura",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 329,
+    "palavra": "Joalheria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 330,
+    "palavra": "Livraria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 331,
+    "palavra": "Papelaria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 332,
+    "palavra": "Brinquedoteca",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 333,
+    "palavra": "Clínica",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 334,
+    "palavra": "Petshop",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 335,
+    "palavra": "Veterinária",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 336,
+    "palavra": "Hotel",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 337,
+    "palavra": "Motel",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 338,
+    "palavra": "Pousada",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 339,
+    "palavra": "Hostel",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 340,
+    "palavra": "Acampamento",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 341,
+    "palavra": "Parque",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 342,
+    "palavra": "Praça",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 343,
+    "palavra": "Zoológico",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 344,
+    "palavra": "Circo",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 345,
+    "palavra": "Parque de Diversões",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 346,
+    "palavra": "Rodoviária",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 347,
+    "palavra": "Aeroporto",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 348,
+    "palavra": "Porto",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 349,
+    "palavra": "Estação",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 350,
+    "palavra": "Metrô",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 351,
+    "palavra": "Delegacia",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 352,
+    "palavra": "Bombeiros",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 353,
+    "palavra": "Prefeitura",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 354,
+    "palavra": "Câmara",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 355,
+    "palavra": "Fórum",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 356,
+    "palavra": "Cartório",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 357,
+    "palavra": "Imobiliária",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 358,
+    "palavra": "Agência",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 359,
+    "palavra": "Sindicato",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 360,
+    "palavra": "Fábrica",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 361,
+    "palavra": "Armazém",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 362,
+    "palavra": "Galpão",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 363,
+    "palavra": "Feira",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 364,
+    "palavra": "Mercadão",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 365,
+    "palavra": "Banca",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 366,
+    "palavra": "Quiosque",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 367,
+    "palavra": "Bar",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 368,
+    "palavra": "Pub",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 369,
+    "palavra": "Boate",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 370,
+    "palavra": "Balada",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 371,
+    "palavra": "Loja",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 372,
+    "palavra": "Sapataria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 373,
+    "palavra": "Ótica",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 374,
+    "palavra": "Perfumaria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 375,
+    "palavra": "Cosméticos",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 376,
+    "palavra": "Eletro",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 377,
+    "palavra": "Móveis",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 378,
+    "palavra": "Construção",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 379,
+    "palavra": "Tintas",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 380,
+    "palavra": "Ferragens",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 381,
+    "palavra": "Vidraçaria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 382,
+    "palavra": "Marcenaria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 383,
+    "palavra": "Serralheria",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 384,
+    "palavra": "Gráfica",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 385,
+    "palavra": "Copiladora",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 386,
+    "palavra": "Lan House",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 387,
+    "palavra": "Estúdio",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 388,
+    "palavra": "Tatuador",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 389,
+    "palavra": "Dentista",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 390,
+    "palavra": "Nutricionista",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 391,
+    "palavra": "Psicólogo",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 392,
+    "palavra": "Advogado",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 393,
+    "palavra": "Contador",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 394,
+    "palavra": "Arquiteto",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 395,
+    "palavra": "Engenheiro",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 396,
+    "palavra": "Despachante",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 397,
+    "palavra": "Seguradora",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 398,
+    "palavra": "Funerária",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 399,
+    "palavra": "Cemitério",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 400,
+    "palavra": "Creche",
+    "categoria": "Estabelecimento"
+  },
+  {
+    "id": 401,
+    "palavra": "Camisa",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 402,
+    "palavra": "Camiseta",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 403,
+    "palavra": "Regata",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 404,
+    "palavra": "Polo",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 405,
+    "palavra": "Blusa",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 406,
+    "palavra": "Suéter",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 407,
+    "palavra": "Casaco",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 408,
+    "palavra": "Jaqueta",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 409,
+    "palavra": "Sobretudo",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 410,
+    "palavra": "Moletom",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 411,
+    "palavra": "Calça",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 412,
+    "palavra": "Jeans",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 413,
+    "palavra": "Bermuda",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 414,
+    "palavra": "Shorts",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 415,
+    "palavra": "Saia",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 416,
+    "palavra": "Vestido",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 417,
+    "palavra": "Macacão",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 418,
+    "palavra": "Jardineira",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 419,
+    "palavra": "Legging",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 420,
+    "palavra": "Moletom",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 421,
+    "palavra": "Cueca",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 422,
+    "palavra": "Calcinha",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 423,
+    "palavra": "Sutiã",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 424,
+    "palavra": "Meia",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 425,
+    "palavra": "Collant",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 426,
+    "palavra": "Maiô",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 427,
+    "palavra": "Biquíni",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 428,
+    "palavra": "Sunga",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 429,
+    "palavra": "Pijama",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 430,
+    "palavra": "Camisola",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 431,
+    "palavra": "Roupão",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 432,
+    "palavra": "Cinto",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 433,
+    "palavra": "Gravata",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 434,
+    "palavra": "Cachecol",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 435,
+    "palavra": "Luva",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 436,
+    "palavra": "Gorro",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 437,
+    "palavra": "Boné",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 438,
+    "palavra": "Chapéu",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 439,
+    "palavra": "Boina",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 440,
+    "palavra": "Viseira",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 441,
+    "palavra": "Sapato",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 442,
+    "palavra": "Tênis",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 443,
+    "palavra": "Sapatilha",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 444,
+    "palavra": "Salto",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 445,
+    "palavra": "Bota",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 446,
+    "palavra": "Sandália",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 447,
+    "palavra": "Chinelo",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 448,
+    "palavra": "Pantufa",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 449,
+    "palavra": "Botina",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 450,
+    "palavra": "Chuteira",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 451,
+    "palavra": "Avental",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 452,
+    "palavra": "Uniforme",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 453,
+    "palavra": "Jaleco",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 454,
+    "palavra": "Kimono",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 455,
+    "palavra": "Toga",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 456,
+    "palavra": "Beca",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 457,
+    "palavra": "Colete",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 458,
+    "palavra": "Paletó",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 459,
+    "palavra": "Blazer",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 460,
+    "palavra": "Smoking",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 461,
+    "palavra": "Terno",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 462,
+    "palavra": "Fraque",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 463,
+    "palavra": "Corpete",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 464,
+    "palavra": "Espartilho",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 465,
+    "palavra": "Anágua",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 466,
+    "palavra": "Capa",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 467,
+    "palavra": "Xale",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 468,
+    "palavra": "Poncho",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 469,
+    "palavra": "Canga",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 470,
+    "palavra": "Bandana",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 471,
+    "palavra": "Fralda",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 472,
+    "palavra": "Babador",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 473,
+    "palavra": "Polaina",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 474,
+    "palavra": "Manguito",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 475,
+    "palavra": "Meia-calça",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 476,
+    "palavra": "Suspensório",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 477,
+    "palavra": "Cinta",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 478,
+    "palavra": "Saída",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 479,
+    "palavra": "Kilt",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 480,
+    "palavra": "Sári",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 481,
+    "palavra": "Poncho",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 482,
+    "palavra": "Galocha",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 483,
+    "palavra": "Mocassim",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 484,
+    "palavra": "Oxford",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 485,
+    "palavra": "Alpergata",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 486,
+    "palavra": "Tamanco",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 487,
+    "palavra": "Crocs",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 488,
+    "palavra": "Cadarço",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 489,
+    "palavra": "Zíper",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 490,
+    "palavra": "Botão",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 491,
+    "palavra": "Velcro",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 492,
+    "palavra": "Fivela",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 493,
+    "palavra": "Alça",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 494,
+    "palavra": "Gola",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 495,
+    "palavra": "Manga",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 496,
+    "palavra": "Barra",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 497,
+    "palavra": "Bolso",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 498,
+    "palavra": "Capuz",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 499,
+    "palavra": "Forro",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 500,
+    "palavra": "Costura",
+    "categoria": "Roupas"
+  },
+  {
+    "id": 501,
+    "palavra": "Cachorro",
+    "categoria": "Animal"
+  },
+  {
+    "id": 502,
+    "palavra": "Gato",
+    "categoria": "Animal"
+  },
+  {
+    "id": 503,
+    "palavra": "Pássaro",
+    "categoria": "Animal"
+  },
+  {
+    "id": 504,
+    "palavra": "Peixe",
+    "categoria": "Animal"
+  },
+  {
+    "id": 505,
+    "palavra": "Cavalo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 506,
+    "palavra": "Vaca",
+    "categoria": "Animal"
+  },
+  {
+    "id": 507,
+    "palavra": "Boi",
+    "categoria": "Animal"
+  },
+  {
+    "id": 508,
+    "palavra": "Porco",
+    "categoria": "Animal"
+  },
+  {
+    "id": 509,
+    "palavra": "Ovelha",
+    "categoria": "Animal"
+  },
+  {
+    "id": 510,
+    "palavra": "Cabra",
+    "categoria": "Animal"
+  },
+  {
+    "id": 511,
+    "palavra": "Galinha",
+    "categoria": "Animal"
+  },
+  {
+    "id": 512,
+    "palavra": "Pato",
+    "categoria": "Animal"
+  },
+  {
+    "id": 513,
+    "palavra": "Peru",
+    "categoria": "Animal"
+  },
+  {
+    "id": 514,
+    "palavra": "Ganso",
+    "categoria": "Animal"
+  },
+  {
+    "id": 515,
+    "palavra": "Coelho",
+    "categoria": "Animal"
+  },
+  {
+    "id": 516,
+    "palavra": "Rato",
+    "categoria": "Animal"
+  },
+  {
+    "id": 517,
+    "palavra": "Camundongo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 518,
+    "palavra": "Hamster",
+    "categoria": "Animal"
+  },
+  {
+    "id": 519,
+    "palavra": "Esquilo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 520,
+    "palavra": "Castor",
+    "categoria": "Animal"
+  },
+  {
+    "id": 521,
+    "palavra": "Urso",
+    "categoria": "Animal"
+  },
+  {
+    "id": 522,
+    "palavra": "Lobo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 523,
+    "palavra": "Raposa",
+    "categoria": "Animal"
+  },
+  {
+    "id": 524,
+    "palavra": "Leão",
+    "categoria": "Animal"
+  },
+  {
+    "id": 525,
+    "palavra": "Tigre",
+    "categoria": "Animal"
+  },
+  {
+    "id": 526,
+    "palavra": "Onça",
+    "categoria": "Animal"
+  },
+  {
+    "id": 527,
+    "palavra": "Pantera",
+    "categoria": "Animal"
+  },
+  {
+    "id": 528,
+    "palavra": "Guepardo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 529,
+    "palavra": "Leopardo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 530,
+    "palavra": "Puma",
+    "categoria": "Animal"
+  },
+  {
+    "id": 531,
+    "palavra": "Macaco",
+    "categoria": "Animal"
+  },
+  {
+    "id": 532,
+    "palavra": "Gorila",
+    "categoria": "Animal"
+  },
+  {
+    "id": 533,
+    "palavra": "Chimpanzé",
+    "categoria": "Animal"
+  },
+  {
+    "id": 534,
+    "palavra": "Orangotango",
+    "categoria": "Animal"
+  },
+  {
+    "id": 535,
+    "palavra": "Babuíno",
+    "categoria": "Animal"
+  },
+  {
+    "id": 536,
+    "palavra": "Elefante",
+    "categoria": "Animal"
+  },
+  {
+    "id": 537,
+    "palavra": "Rinoceronte",
+    "categoria": "Animal"
+  },
+  {
+    "id": 538,
+    "palavra": "Hipopótamo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 539,
+    "palavra": "Girafa",
+    "categoria": "Animal"
+  },
+  {
+    "id": 540,
+    "palavra": "Zebra",
+    "categoria": "Animal"
+  },
+  {
+    "id": 541,
+    "palavra": "Camelo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 542,
+    "palavra": "Dromedário",
+    "categoria": "Animal"
+  },
+  {
+    "id": 543,
+    "palavra": "Canguru",
+    "categoria": "Animal"
+  },
+  {
+    "id": 544,
+    "palavra": "Coala",
+    "categoria": "Animal"
+  },
+  {
+    "id": 545,
+    "palavra": "Panda",
+    "categoria": "Animal"
+  },
+  {
+    "id": 546,
+    "palavra": "Urso Polar",
+    "categoria": "Animal"
+  },
+  {
+    "id": 547,
+    "palavra": "Pinguim",
+    "categoria": "Animal"
+  },
+  {
+    "id": 548,
+    "palavra": "Foca",
+    "categoria": "Animal"
+  },
+  {
+    "id": 549,
+    "palavra": "Leão-marinho",
+    "categoria": "Animal"
+  },
+  {
+    "id": 550,
+    "palavra": "Morsa",
+    "categoria": "Animal"
+  },
+  {
+    "id": 551,
+    "palavra": "Baleia",
+    "categoria": "Animal"
+  },
+  {
+    "id": 552,
+    "palavra": "Golfinho",
+    "categoria": "Animal"
+  },
+  {
+    "id": 553,
+    "palavra": "Tubarão",
+    "categoria": "Animal"
+  },
+  {
+    "id": 554,
+    "palavra": "Polvo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 555,
+    "palavra": "Lula",
+    "categoria": "Animal"
+  },
+  {
+    "id": 556,
+    "palavra": "Água-viva",
+    "categoria": "Animal"
+  },
+  {
+    "id": 557,
+    "palavra": "Estrela-do-mar",
+    "categoria": "Animal"
+  },
+  {
+    "id": 558,
+    "palavra": "Caranguejo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 559,
+    "palavra": "Lagosta",
+    "categoria": "Animal"
+  },
+  {
+    "id": 560,
+    "palavra": "Camarão",
+    "categoria": "Animal"
+  },
+  {
+    "id": 561,
+    "palavra": "Sapo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 562,
+    "palavra": "Rã",
+    "categoria": "Animal"
+  },
+  {
+    "id": 563,
+    "palavra": "Perereca",
+    "categoria": "Animal"
+  },
+  {
+    "id": 564,
+    "palavra": "Jacaré",
+    "categoria": "Animal"
+  },
+  {
+    "id": 565,
+    "palavra": "Crocodilo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 566,
+    "palavra": "Tartaruga",
+    "categoria": "Animal"
+  },
+  {
+    "id": 567,
+    "palavra": "Jabuti",
+    "categoria": "Animal"
+  },
+  {
+    "id": 568,
+    "palavra": "Cobra",
+    "categoria": "Animal"
+  },
+  {
+    "id": 569,
+    "palavra": "Lagarto",
+    "categoria": "Animal"
+  },
+  {
+    "id": 570,
+    "palavra": "Camaleão",
+    "categoria": "Animal"
+  },
+  {
+    "id": 571,
+    "palavra": "Iguana",
+    "categoria": "Animal"
+  },
+  {
+    "id": 572,
+    "palavra": "Aranha",
+    "categoria": "Animal"
+  },
+  {
+    "id": 573,
+    "palavra": "Escorpião",
+    "categoria": "Animal"
+  },
+  {
+    "id": 574,
+    "palavra": "Centopeia",
+    "categoria": "Animal"
+  },
+  {
+    "id": 575,
+    "palavra": "Formiga",
+    "categoria": "Animal"
+  },
+  {
+    "id": 576,
+    "palavra": "Abelha",
+    "categoria": "Animal"
+  },
+  {
+    "id": 577,
+    "palavra": "Vespa",
+    "categoria": "Animal"
+  },
+  {
+    "id": 578,
+    "palavra": "Mosquito",
+    "categoria": "Animal"
+  },
+  {
+    "id": 579,
+    "palavra": "Mosca",
+    "categoria": "Animal"
+  },
+  {
+    "id": 580,
+    "palavra": "Barata",
+    "categoria": "Animal"
+  },
+  {
+    "id": 581,
+    "palavra": "Gafanhoto",
+    "categoria": "Animal"
+  },
+  {
+    "id": 582,
+    "palavra": "Grilo",
+    "categoria": "Animal"
+  },
+  {
+    "id": 583,
+    "palavra": "Borboleta",
+    "categoria": "Animal"
+  },
+  {
+    "id": 584,
+    "palavra": "Mariposa",
+    "categoria": "Animal"
+  },
+  {
+    "id": 585,
+    "palavra": "Joaninha",
+    "categoria": "Animal"
+  },
+  {
+    "id": 586,
+    "palavra": "Besouro",
+    "categoria": "Animal"
+  },
+  {
+    "id": 587,
+    "palavra": "Caracol",
+    "categoria": "Animal"
+  },
+  {
+    "id": 588,
+    "palavra": "Lesma",
+    "categoria": "Animal"
+  },
+  {
+    "id": 589,
+    "palavra": "Minhoca",
+    "categoria": "Animal"
+  },
+  {
+    "id": 590,
+    "palavra": "Sanguessuga",
+    "categoria": "Animal"
+  },
+  {
+    "id": 591,
+    "palavra": "Águia",
+    "categoria": "Animal"
+  },
+  {
+    "id": 592,
+    "palavra": "Falcão",
+    "categoria": "Animal"
+  },
+  {
+    "id": 593,
+    "palavra": "Coruja",
+    "categoria": "Animal"
+  },
+  {
+    "id": 594,
+    "palavra": "Gavião",
+    "categoria": "Animal"
+  },
+  {
+    "id": 595,
+    "palavra": "Urubu",
+    "categoria": "Animal"
+  },
+  {
+    "id": 596,
+    "palavra": "Abutre",
+    "categoria": "Animal"
+  },
+  {
+    "id": 597,
+    "palavra": "Avestruz",
+    "categoria": "Animal"
+  },
+  {
+    "id": 598,
+    "palavra": "Ema",
+    "categoria": "Animal"
+  },
+  {
+    "id": 599,
+    "palavra": "Cegonha",
+    "categoria": "Animal"
+  },
+  {
+    "id": 600,
+    "palavra": "Pelicano",
+    "categoria": "Animal"
+  },
+  {
+    "id": 601,
+    "palavra": "Cabeça",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 602,
+    "palavra": "Cabelo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 603,
+    "palavra": "Testa",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 604,
+    "palavra": "Sobrancelha",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 605,
+    "palavra": "Olho",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 606,
+    "palavra": "Cílios",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 607,
+    "palavra": "Nariz",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 608,
+    "palavra": "Orelha",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 609,
+    "palavra": "Boca",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 610,
+    "palavra": "Lábio",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 611,
+    "palavra": "Dente",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 612,
+    "palavra": "Língua",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 613,
+    "palavra": "Bochecha",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 614,
+    "palavra": "Queixo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 615,
+    "palavra": "Pescoço",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 616,
+    "palavra": "Nuca",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 617,
+    "palavra": "Ombro",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 618,
+    "palavra": "Braço",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 619,
+    "palavra": "Cotovelo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 620,
+    "palavra": "Antebraço",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 621,
+    "palavra": "Pulso",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 622,
+    "palavra": "Mão",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 623,
+    "palavra": "Dedo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 624,
+    "palavra": "Polegar",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 625,
+    "palavra": "Unha",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 626,
+    "palavra": "Peito",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 627,
+    "palavra": "Seio",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 628,
+    "palavra": "Abdome",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 629,
+    "palavra": "Umbigo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 630,
+    "palavra": "Costas",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 631,
+    "palavra": "Coluna",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 632,
+    "palavra": "Cintura",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 633,
+    "palavra": "Quadril",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 634,
+    "palavra": "Bumbum",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 635,
+    "palavra": "Perna",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 636,
+    "palavra": "Coxa",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 637,
+    "palavra": "Joelho",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 638,
+    "palavra": "Canela",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 639,
+    "palavra": "Panturrilha",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 640,
+    "palavra": "Tornozelo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 641,
+    "palavra": "Pé",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 642,
+    "palavra": "Calcanhar",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 643,
+    "palavra": "Dedo do pé",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 644,
+    "palavra": "Pele",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 645,
+    "palavra": "Osso",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 646,
+    "palavra": "Músculo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 647,
+    "palavra": "Sangue",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 648,
+    "palavra": "Veia",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 649,
+    "palavra": "Coração",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 650,
+    "palavra": "Pulmão",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 651,
+    "palavra": "Estômago",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 652,
+    "palavra": "Fígado",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 653,
+    "palavra": "Rim",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 654,
+    "palavra": "Intestino",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 655,
+    "palavra": "Cérebro",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 656,
+    "palavra": "Nervo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 657,
+    "palavra": "Garganta",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 658,
+    "palavra": "Esôfago",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 659,
+    "palavra": "Traqueia",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 660,
+    "palavra": "Voz",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 661,
+    "palavra": "Suor",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 662,
+    "palavra": "Lágrima",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 663,
+    "palavra": "Cuspe",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 664,
+    "palavra": "Ranho",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 665,
+    "palavra": "Cera",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 666,
+    "palavra": "Caspa",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 667,
+    "palavra": "Pelo",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 668,
+    "palavra": "Sarda",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 669,
+    "palavra": "Pinta",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 670,
+    "palavra": "Cicatriz",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 671,
+    "palavra": "Rosto",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 672,
+    "palavra": "Tímpano",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 673,
+    "palavra": "Íris",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 674,
+    "palavra": "Pupila",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 675,
+    "palavra": "Gengiva",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 676,
+    "palavra": "Céu da boca",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 677,
+    "palavra": "Amígdala",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 678,
+    "palavra": "Artéria",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 679,
+    "palavra": "Pâncreas",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 680,
+    "palavra": "Vesícula",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 681,
+    "palavra": "Baço",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 682,
+    "palavra": "Apêndice",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 683,
+    "palavra": "Bexiga",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 684,
+    "palavra": "Útero",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 685,
+    "palavra": "Ovário",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 686,
+    "palavra": "Próstata",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 687,
+    "palavra": "Costela",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 688,
+    "palavra": "Clavícula",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 689,
+    "palavra": "Escápula",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 690,
+    "palavra": "Bacia",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 691,
+    "palavra": "Fêmur",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 692,
+    "palavra": "Tíbia",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 693,
+    "palavra": "Fíbula",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 694,
+    "palavra": "Rádio",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 695,
+    "palavra": "Ulna",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 696,
+    "palavra": "Úmero",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 697,
+    "palavra": "Cervical",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 698,
+    "palavra": "Mandíbula",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 699,
+    "palavra": "Maxilar",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 700,
+    "palavra": "Crânio",
+    "categoria": "Corpo humano"
+  },
+  {
+    "id": 701,
+    "palavra": "Superman",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 702,
+    "palavra": "Batman",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 703,
+    "palavra": "Mulher-Maravilha",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 704,
+    "palavra": "Homem-Aranha",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 705,
+    "palavra": "Homem de Ferro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 706,
+    "palavra": "Capitão América",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 707,
+    "palavra": "Thor",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 708,
+    "palavra": "Hulk",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 709,
+    "palavra": "Doutor Estranho",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 710,
+    "palavra": "Pantera Negra",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 711,
+    "palavra": "Flash",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 712,
+    "palavra": "Aquaman",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 713,
+    "palavra": "Ciborgue",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 714,
+    "palavra": "Lanterna Verde",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 715,
+    "palavra": "Arqueiro Verde",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 716,
+    "palavra": "Asa Noturna",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 717,
+    "palavra": "Robin",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 718,
+    "palavra": "Batgirl",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 719,
+    "palavra": "Supergirl",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 720,
+    "palavra": "Ravena",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 721,
+    "palavra": "Mutano",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 722,
+    "palavra": "Estelar",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 723,
+    "palavra": "Cyborg",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 724,
+    "palavra": "Wolverine",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 725,
+    "palavra": "Ciclope",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 726,
+    "palavra": "Jean Grey",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 727,
+    "palavra": "Tempestade",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 728,
+    "palavra": "Vampira",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 729,
+    "palavra": "Noturno",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 730,
+    "palavra": "Prof. Xavier",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 731,
+    "palavra": "Magneto",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 732,
+    "palavra": "Deadpool",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 733,
+    "palavra": "Demolidor",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 734,
+    "palavra": "Justiceiro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 735,
+    "palavra": "Motoqueiro Fantasma",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 736,
+    "palavra": "Blade",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 737,
+    "palavra": "Luke Cage",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 738,
+    "palavra": "Punho de Ferro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 739,
+    "palavra": "Jessica Jones",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 740,
+    "palavra": "Viúva Negra",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 741,
+    "palavra": "Gavião Arqueiro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 742,
+    "palavra": "Homem-Formiga",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 743,
+    "palavra": "Vespa",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 744,
+    "palavra": "Falcão",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 745,
+    "palavra": "Soldado Invernal",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 746,
+    "palavra": "Feiticeira Escarlate",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 747,
+    "palavra": "Visão",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 748,
+    "palavra": "Máquina de Combate",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 749,
+    "palavra": "Senhor Fantástico",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 750,
+    "palavra": "Mulher Invisível",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 751,
+    "palavra": "Tocha Humana",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 752,
+    "palavra": "Coisa",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 753,
+    "palavra": "Surfista Prateado",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 754,
+    "palavra": "Nova",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 755,
+    "palavra": "Guardiões da Galáxia",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 756,
+    "palavra": "Senhor das Estrelas",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 757,
+    "palavra": "Gamora",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 758,
+    "palavra": "Drax",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 759,
+    "palavra": "Rocket Raccoon",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 760,
+    "palavra": "Groot",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 761,
+    "palavra": "Mantis",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 762,
+    "palavra": "Nebulosa",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 763,
+    "palavra": "Capitã Marvel",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 764,
+    "palavra": "Ms. Marvel",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 765,
+    "palavra": "Shazam",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 766,
+    "palavra": "Adão Negro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 767,
+    "palavra": "Gavião Negro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 768,
+    "palavra": "Mulher-Gavião",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 769,
+    "palavra": "Senhor Destino",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 770,
+    "palavra": "Zatanna",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 771,
+    "palavra": "Espectro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 772,
+    "palavra": "Constantine",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 773,
+    "palavra": "Monstro do Pântano",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 774,
+    "palavra": "Homem-Borracha",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 775,
+    "palavra": "Homem-Elástico",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 776,
+    "palavra": "Superboy",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 777,
+    "palavra": "Moça-Maravilha",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 778,
+    "palavra": "Impulso",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 779,
+    "palavra": "Aqualad",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 780,
+    "palavra": "Arsenal",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 781,
+    "palavra": "Batwoman",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 782,
+    "palavra": "Caçadora",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 783,
+    "palavra": "Canário Negro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 784,
+    "palavra": "Poeira Estelar",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 785,
+    "palavra": "Gladiador",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 786,
+    "palavra": "Raio Negro",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 787,
+    "palavra": "Medusa",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 788,
+    "palavra": "Karnak",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 789,
+    "palavra": "Gorgon",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 790,
+    "palavra": "Cristal",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 791,
+    "palavra": "Quake",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 792,
+    "palavra": "Hércules",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 793,
+    "palavra": "Vingadores",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 794,
+    "palavra": "Liga da Justiça",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 795,
+    "palavra": "X-Men",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 796,
+    "palavra": "Jovens Titãs",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 797,
+    "palavra": "Defensores",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 798,
+    "palavra": "Quarteto Fantástico",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 799,
+    "palavra": "Inumanos",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 800,
+    "palavra": "Eternos",
+    "categoria": "Heróis"
+  },
+  {
+    "id": 801,
+    "palavra": "Arroz",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 802,
+    "palavra": "Feijão",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 803,
+    "palavra": "Macarrão",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 804,
+    "palavra": "Carne",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 805,
+    "palavra": "Frango",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 806,
+    "palavra": "Peixe",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 807,
+    "palavra": "Ovo",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 808,
+    "palavra": "Salada",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 809,
+    "palavra": "Batata",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 810,
+    "palavra": "Tomate",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 811,
+    "palavra": "Cenoura",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 812,
+    "palavra": "Cebola",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 813,
+    "palavra": "Alho",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 814,
+    "palavra": "Sal",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 815,
+    "palavra": "Açúcar",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 816,
+    "palavra": "Pimenta",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 817,
+    "palavra": "Azeite",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 818,
+    "palavra": "Óleo",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 819,
+    "palavra": "Manteiga",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 820,
+    "palavra": "Margarina",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 821,
+    "palavra": "Pão",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 822,
+    "palavra": "Queijo",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 823,
+    "palavra": "Presunto",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 824,
+    "palavra": "Mortadela",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 825,
+    "palavra": "Salsicha",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 826,
+    "palavra": "Linguiça",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 827,
+    "palavra": "Bacon",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 828,
+    "palavra": "Hambúrguer",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 829,
+    "palavra": "Pizza",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 830,
+    "palavra": "Lasanha",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 831,
+    "palavra": "Bolacha",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 832,
+    "palavra": "Biscoito",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 833,
+    "palavra": "Bolo",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 834,
+    "palavra": "Torta",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 835,
+    "palavra": "Pudim",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 836,
+    "palavra": "Gelatina",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 837,
+    "palavra": "Sorvete",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 838,
+    "palavra": "Chocolate",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 839,
+    "palavra": "Bala",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 840,
+    "palavra": "Chiclete",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 841,
+    "palavra": "Sopa",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 842,
+    "palavra": "Caldo",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 843,
+    "palavra": "Farofa",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 844,
+    "palavra": "Farinha",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 845,
+    "palavra": "Milho",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 846,
+    "palavra": "Pipoca",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 847,
+    "palavra": "Mendoim",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 848,
+    "palavra": "Amêndoa",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 849,
+    "palavra": "Noz",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 850,
+    "palavra": "Avelã",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 851,
+    "palavra": "Pão de queijo",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 852,
+    "palavra": "Coxinha",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 853,
+    "palavra": "Empada",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 854,
+    "palavra": "Pastel",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 855,
+    "palavra": "Kibe",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 856,
+    "palavra": "Esfiha",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 857,
+    "palavra": "Churros",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 858,
+    "palavra": "Crepe",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 859,
+    "palavra": "Tapioca",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 860,
+    "palavra": "Açaí",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 861,
+    "palavra": "Iogurte",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 862,
+    "palavra": "Creme de leite",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 863,
+    "palavra": "Leite condensado",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 864,
+    "palavra": "Doce de leite",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 865,
+    "palavra": "Brigadeiro",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 866,
+    "palavra": "Beijinho",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 867,
+    "palavra": "Paçoca",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 868,
+    "palavra": "Pé de moleque",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 869,
+    "palavra": "Goiabada",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 870,
+    "palavra": "Marmelada",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 871,
+    "palavra": "Sashimi",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 872,
+    "palavra": "Sushi",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 873,
+    "palavra": "Temaki",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 874,
+    "palavra": "Yakisoba",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 875,
+    "palavra": "Estrogonofe",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 876,
+    "palavra": "Feijoada",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 877,
+    "palavra": "Churrasco",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 878,
+    "palavra": "Moqueca",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 879,
+    "palavra": "Vatapá",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 880,
+    "palavra": "Acarajé",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 881,
+    "palavra": "Quindim",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 882,
+    "palavra": "Cocada",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 883,
+    "palavra": "Pamonha",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 884,
+    "palavra": "Canjica",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 885,
+    "palavra": "Arroz doce",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 886,
+    "palavra": "Rabanada",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 887,
+    "palavra": "Panetone",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 888,
+    "palavra": "Ovo de Páscoa",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 889,
+    "palavra": "Cuzcuz",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 890,
+    "palavra": "Mandioca",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 891,
+    "palavra": "Maçã",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 892,
+    "palavra": "Banana",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 893,
+    "palavra": "Laranja",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 894,
+    "palavra": "Limão",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 895,
+    "palavra": "Morango",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 896,
+    "palavra": "Uva",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 897,
+    "palavra": "Pera",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 898,
+    "palavra": "Abacaxi",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 899,
+    "palavra": "Melancia",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 900,
+    "palavra": "Melão",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 901,
+    "palavra": "Mamão",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 902,
+    "palavra": "Goiaba",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 903,
+    "palavra": "Manga",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 904,
+    "palavra": "Maracujá",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 905,
+    "palavra": "Kiwi",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 906,
+    "palavra": "Pêssego",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 907,
+    "palavra": "Ameixa",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 908,
+    "palavra": "Cereja",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 909,
+    "palavra": "Amora",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 910,
+    "palavra": "Framboesa",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 911,
+    "palavra": "Mirtilo",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 912,
+    "palavra": "Abacate",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 913,
+    "palavra": "Coco",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 914,
+    "palavra": "Cacau",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 915,
+    "palavra": "Caju",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 916,
+    "palavra": "Acerola",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 917,
+    "palavra": "Pitanga",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 918,
+    "palavra": "Jabuticaba",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 919,
+    "palavra": "Carambola",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 920,
+    "palavra": "Caqui",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 921,
+    "palavra": "Figo",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 922,
+    "palavra": "Romã",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 923,
+    "palavra": "Tamarindo",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 924,
+    "palavra": "Umbu",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 925,
+    "palavra": "Siriguela",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 926,
+    "palavra": "Cajá",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 927,
+    "palavra": "Cupuaçu",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 928,
+    "palavra": "Graviola",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 929,
+    "palavra": "Atemoia",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 930,
+    "palavra": "Pinha",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 931,
+    "palavra": "Fruta do conde",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 932,
+    "palavra": "Jaca",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 933,
+    "palavra": "Lichia",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 934,
+    "palavra": "Pequi",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 935,
+    "palavra": "Cranberry",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 936,
+    "palavra": "Romã",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 937,
+    "palavra": "Tangerina",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 938,
+    "palavra": "Mexerica",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 939,
+    "palavra": "Bergamota",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 940,
+    "palavra": "Lima",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 941,
+    "palavra": "Toranja",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 942,
+    "palavra": "Cidra",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 943,
+    "palavra": "Nectarina",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 944,
+    "palavra": "Damasco",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 945,
+    "palavra": "Tâmara",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 946,
+    "palavra": "Groselha",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 947,
+    "palavra": "Guaraná",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 948,
+    "palavra": "Açaí",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 949,
+    "palavra": "Pitaya",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 950,
+    "palavra": "Kinkan",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 951,
+    "palavra": "Physalis",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 952,
+    "palavra": "Camu-camu",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 953,
+    "palavra": "Araçá",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 954,
+    "palavra": "Uva-ia",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 955,
+    "palavra": "Cambuci",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 956,
+    "palavra": "Grumixama",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 957,
+    "palavra": "Cereja-do-rio-grande",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 958,
+    "palavra": "Cabeludinha",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 959,
+    "palavra": "Abiu",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 960,
+    "palavra": "Mabolo",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 961,
+    "palavra": "Pitaia",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 962,
+    "palavra": "Mangostão",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 963,
+    "palavra": "Rambutan",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 964,
+    "palavra": "Longan",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 965,
+    "palavra": "Lúcuma",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 966,
+    "palavra": "Noni",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 967,
+    "palavra": "Tamarillo",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 968,
+    "palavra": "Kiwano",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 969,
+    "palavra": "Marmelo",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 970,
+    "palavra": "Nêspera",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 971,
+    "palavra": "Seriguela",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 972,
+    "palavra": "Sapoti",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 973,
+    "palavra": "Fruta-pão",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 974,
+    "palavra": "Jambo",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 975,
+    "palavra": "Jambolão",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 976,
+    "palavra": "Cajamanga",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 977,
+    "palavra": "Tarumã",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 978,
+    "palavra": "Bacuri",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 979,
+    "palavra": "Buriti",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 980,
+    "palavra": "Pupunha",
+    "categoria": "Fruta"
+  },
+  {
+    "id": 981,
+    "palavra": "Futebol",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 982,
+    "palavra": "Vôlei",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 983,
+    "palavra": "Basquete",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 984,
+    "palavra": "Tênis",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 985,
+    "palavra": "Natação",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 986,
+    "palavra": "Atletismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 987,
+    "palavra": "Ginástica",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 988,
+    "palavra": "Judô",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 989,
+    "palavra": "Caratê",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 990,
+    "palavra": "Boxe",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 991,
+    "palavra": "MMA",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 992,
+    "palavra": "Luta Livre",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 993,
+    "palavra": "Esgrima",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 994,
+    "palavra": "Tiro com arco",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 995,
+    "palavra": "Hipismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 996,
+    "palavra": "Ciclismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 997,
+    "palavra": "Automobilismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 998,
+    "palavra": "Motociclismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 999,
+    "palavra": "Fórmula 1",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1000,
+    "palavra": "Kart",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1001,
+    "palavra": "Surfe",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1002,
+    "palavra": "Skate",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1003,
+    "palavra": "Patinação",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1004,
+    "palavra": "Hóquei",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1005,
+    "palavra": "Golfe",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1006,
+    "palavra": "Rúgbi",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1007,
+    "palavra": "Futebol Americano",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1008,
+    "palavra": "Beisebol",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1009,
+    "palavra": "Críquete",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1010,
+    "palavra": "Handebol",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1011,
+    "palavra": "Polo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1012,
+    "palavra": "Polo Aquático",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1013,
+    "palavra": "Remo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1014,
+    "palavra": "Canoagem",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1015,
+    "palavra": "Vela",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1016,
+    "palavra": "Levantamento de peso",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1017,
+    "palavra": "Triatlo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1018,
+    "palavra": "Maratona",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1019,
+    "palavra": "Salto em distância",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1020,
+    "palavra": "Salto em altura",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1021,
+    "palavra": "Dardo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1022,
+    "palavra": "Peso",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1023,
+    "palavra": "Disco",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1024,
+    "palavra": "Martelo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1025,
+    "palavra": "Badminton",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1026,
+    "palavra": "Tênis de mesa",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1027,
+    "palavra": "Squash",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1028,
+    "palavra": "Boliche",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1029,
+    "palavra": "Sinuca",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1030,
+    "palavra": "Dardos",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1031,
+    "palavra": "Xadrez",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1032,
+    "palavra": "Damas",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1033,
+    "palavra": "Poker",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1034,
+    "palavra": "E-sports",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1035,
+    "palavra": "Crossfit",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1036,
+    "palavra": "Fisiculturismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1037,
+    "palavra": "Escalada",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1038,
+    "palavra": "Alpinismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1039,
+    "palavra": "Paraquedismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1040,
+    "palavra": "Asa Delta",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1041,
+    "palavra": "Balonismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1042,
+    "palavra": "Mergulho",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1043,
+    "palavra": "Surfismo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1044,
+    "palavra": "Kitesurf",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1045,
+    "palavra": "Windsurf",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1046,
+    "palavra": "Esqui",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1047,
+    "palavra": "Snowboard",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1048,
+    "palavra": "Bobsled",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1049,
+    "palavra": "Curling",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1050,
+    "palavra": "Patinação Artística",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1051,
+    "palavra": "Ginástica Rítmica",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1052,
+    "palavra": "Ginástica Artística",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1053,
+    "palavra": "Trampolim",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1054,
+    "palavra": "Saltos Ornamentais",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1055,
+    "palavra": "Nado Sincronizado",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1056,
+    "palavra": "Wrestling",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1057,
+    "palavra": "Taekwondo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1058,
+    "palavra": "Muay Thai",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1059,
+    "palavra": "Jiu-Jitsu",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1060,
+    "palavra": "Capoeira",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1061,
+    "palavra": "Sumô",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1062,
+    "palavra": "Aikido",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1063,
+    "palavra": "Kendo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1064,
+    "palavra": "Cubo Mágico",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1065,
+    "palavra": "Trilha",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1066,
+    "palavra": "Orientação",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1067,
+    "palavra": "Biatlo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1068,
+    "palavra": "Pentatlo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1069,
+    "palavra": "Decatlo",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1070,
+    "palavra": "Bocha",
+    "categoria": "Esporte"
+  },
+  {
+    "id": 1071,
+    "palavra": "Água",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1072,
+    "palavra": "Café",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1073,
+    "palavra": "Chá",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1074,
+    "palavra": "Suco",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1075,
+    "palavra": "Refrigerante",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1076,
+    "palavra": "Cerveja",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1077,
+    "palavra": "Vinho",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1078,
+    "palavra": "Vodka",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1079,
+    "palavra": "Whisky",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1080,
+    "palavra": "Rum",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1081,
+    "palavra": "Tequila",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1082,
+    "palavra": "Cachaça",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1083,
+    "palavra": "Gim",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1084,
+    "palavra": "Licor",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1085,
+    "palavra": "Champanhe",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1086,
+    "palavra": "Espumante",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1087,
+    "palavra": "Energético",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1088,
+    "palavra": "Isotônico",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1089,
+    "palavra": "Leite",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1090,
+    "palavra": "Achocolatado",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1091,
+    "palavra": "Vitamina",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1092,
+    "palavra": "Smoothie",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1093,
+    "palavra": "Milkshake",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1094,
+    "palavra": "Limonada",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1095,
+    "palavra": "Laranjada",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1096,
+    "palavra": "Groselha",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1097,
+    "palavra": "Guaraná",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1098,
+    "palavra": "Mate",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1099,
+    "palavra": "Chimarrão",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1100,
+    "palavra": "Tereré",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1101,
+    "palavra": "Caipirinha",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1102,
+    "palavra": "Mojito",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1103,
+    "palavra": "Margarita",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1104,
+    "palavra": "Piña Colada",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1105,
+    "palavra": "Martini",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1106,
+    "palavra": "Cosmopolitan",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1107,
+    "palavra": "Bloody Mary",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1108,
+    "palavra": "Irish Coffee",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1109,
+    "palavra": "Cappuccino",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1110,
+    "palavra": "Espresso",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1111,
+    "palavra": "Macchiato",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1112,
+    "palavra": "Mocha",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1113,
+    "palavra": "Frappuccino",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1114,
+    "palavra": "Latte",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1115,
+    "palavra": "Pingado",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1116,
+    "palavra": "Água de coco",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1117,
+    "palavra": "Água com gás",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1118,
+    "palavra": "Água tônica",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1119,
+    "palavra": "Água saborizada",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1120,
+    "palavra": "Gatorade",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1121,
+    "palavra": "Red Bull",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1122,
+    "palavra": "Monster",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1123,
+    "palavra": "Guaraná Jesus",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1124,
+    "palavra": "Tubaína",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1125,
+    "palavra": "Cajuína",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1126,
+    "palavra": "Sidra",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1127,
+    "palavra": "Hidromel",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1128,
+    "palavra": "Saquê",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1129,
+    "palavra": "Soju",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1130,
+    "palavra": "Tequila",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1131,
+    "palavra": "Pisco",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1132,
+    "palavra": "Absinto",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1133,
+    "palavra": "Campari",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1134,
+    "palavra": "Amarula",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1135,
+    "palavra": "Baileys",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1136,
+    "palavra": "Cointreau",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1137,
+    "palavra": "Curaçau",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1138,
+    "palavra": "Conhaque",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1139,
+    "palavra": "Armagnac",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1140,
+    "palavra": "Grappa",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1141,
+    "palavra": "Chope",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1142,
+    "palavra": "Cerveja artesanal",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1143,
+    "palavra": "Cerveja escura",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1144,
+    "palavra": "Vinho tinto",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1145,
+    "palavra": "Vinho branco",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1146,
+    "palavra": "Vinho rosé",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1147,
+    "palavra": "Vinho do Porto",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1148,
+    "palavra": "Quentão",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1149,
+    "palavra": "Vinho quente",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1150,
+    "palavra": "Sangria",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1151,
+    "palavra": "Clericot",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1152,
+    "palavra": "Ponche",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1153,
+    "palavra": "Coquetel",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1154,
+    "palavra": "Batida",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1155,
+    "palavra": "Caipiroska",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1156,
+    "palavra": "Caipiríssima",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1157,
+    "palavra": "Sakeirinha",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1158,
+    "palavra": "Caipifruta",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1159,
+    "palavra": "Suco verde",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1160,
+    "palavra": "Kombucha",
+    "categoria": "Bebida"
+  },
+  {
+    "id": 1161,
+    "palavra": "Rua",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1162,
+    "palavra": "Avenida",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1163,
+    "palavra": "Praça",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1164,
+    "palavra": "Parque",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1165,
+    "palavra": "Praia",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1166,
+    "palavra": "Montanha",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1167,
+    "palavra": "Floresta",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1168,
+    "palavra": "Deserto",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1169,
+    "palavra": "Ilha",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1170,
+    "palavra": "Oceano",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1171,
+    "palavra": "Mar",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1172,
+    "palavra": "Rio",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1173,
+    "palavra": "Lago",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1174,
+    "palavra": "Cachoeira",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1175,
+    "palavra": "Caverna",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1176,
+    "palavra": "Vale",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1177,
+    "palavra": "Cânion",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1178,
+    "palavra": "Vulcão",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1179,
+    "palavra": "Geleira",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1180,
+    "palavra": "Polo Norte",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1181,
+    "palavra": "Escola",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1182,
+    "palavra": "Hospital",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1183,
+    "palavra": "Igreja",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1184,
+    "palavra": "Banco",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1185,
+    "palavra": "Supermercado",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1186,
+    "palavra": "Shopping",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1187,
+    "palavra": "Cinema",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1188,
+    "palavra": "Teatro",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1189,
+    "palavra": "Estádio",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1190,
+    "palavra": "Aeroporto",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1191,
+    "palavra": "Rodoviária",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1192,
+    "palavra": "Porto",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1193,
+    "palavra": "Estação de trem",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1194,
+    "palavra": "Metrô",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1195,
+    "palavra": "Ponto de ônibus",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1196,
+    "palavra": "Posto de gasolina",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1197,
+    "palavra": "Delegacia",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1198,
+    "palavra": "Bombeiros",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1199,
+    "palavra": "Prefeitura",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1200,
+    "palavra": "Cemitério",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1201,
+    "palavra": "Casa",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1202,
+    "palavra": "Apartamento",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1203,
+    "palavra": "Sítio",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1204,
+    "palavra": "Fazenda",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1205,
+    "palavra": "Chácara",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1206,
+    "palavra": "Mansão",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1207,
+    "palavra": "Cabana",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1208,
+    "palavra": "Castelo",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1209,
+    "palavra": "Palácio",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1210,
+    "palavra": "Tenda",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1211,
+    "palavra": "Quarto",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1212,
+    "palavra": "Sala",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1213,
+    "palavra": "Cozinha",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1214,
+    "palavra": "Banheiro",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1215,
+    "palavra": "Quintal",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1216,
+    "palavra": "Varanda",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1217,
+    "palavra": "Garagem",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1218,
+    "palavra": "Sótão",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1219,
+    "palavra": "Porão",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1220,
+    "palavra": "Jardim",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1221,
+    "palavra": "Piscina",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1222,
+    "palavra": "Quadra",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1223,
+    "palavra": "Campo",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1224,
+    "palavra": "Ringue",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1225,
+    "palavra": "Pista",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1226,
+    "palavra": "Oficina",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1227,
+    "palavra": "Fábrica",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1228,
+    "palavra": "Escritório",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1229,
+    "palavra": "Laboratório",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1230,
+    "palavra": "Biblioteca",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1231,
+    "palavra": "Museu",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1232,
+    "palavra": "Galeria",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1233,
+    "palavra": "Bar",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1234,
+    "palavra": "Restaurante",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1235,
+    "palavra": "Padaria",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1236,
+    "palavra": "Farmácia",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1237,
+    "palavra": "Açougue",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1238,
+    "palavra": "Livraria",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1239,
+    "palavra": "Papelaria",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1240,
+    "palavra": "Loja",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1241,
+    "palavra": "Espaço",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1242,
+    "palavra": "Lua",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1243,
+    "palavra": "Marte",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1244,
+    "palavra": "Sol",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1245,
+    "palavra": "Buraco Negro",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1246,
+    "palavra": "Céu",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1247,
+    "palavra": "Inferno",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1248,
+    "palavra": "Paraíso",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1249,
+    "palavra": "Purgatório",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1250,
+    "palavra": "Limbo",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1251,
+    "palavra": "Fundo do mar",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1252,
+    "palavra": "Topo da montanha",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1253,
+    "palavra": "Trincheira",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1254,
+    "palavra": "Bunker",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1255,
+    "palavra": "Submarino",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1256,
+    "palavra": "Navio pirata",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1257,
+    "palavra": "Nave espacial",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1258,
+    "palavra": "Estação espacial",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1259,
+    "palavra": "Cápsula",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1260,
+    "palavra": "Túnel",
+    "categoria": "Lugar qualquer"
+  },
+  {
+    "id": 1261,
+    "palavra": "Médico",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1262,
+    "palavra": "Enfermeiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1263,
+    "palavra": "Dentista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1264,
+    "palavra": "Veterinário",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1265,
+    "palavra": "Psicólogo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1266,
+    "palavra": "Nutricionista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1267,
+    "palavra": "Fisioterapeuta",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1268,
+    "palavra": "Farmacêutico",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1269,
+    "palavra": "Biomédico",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1270,
+    "palavra": "Cirurgião",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1271,
+    "palavra": "Professor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1272,
+    "palavra": "Pedagogo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1273,
+    "palavra": "Diretor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1274,
+    "palavra": "Cientista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1275,
+    "palavra": "Pesquisador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1276,
+    "palavra": "Historiador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1277,
+    "palavra": "Geógrafo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1278,
+    "palavra": "Filósofo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1279,
+    "palavra": "Sociólogo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1280,
+    "palavra": "Antropólogo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1281,
+    "palavra": "Engenheiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1282,
+    "palavra": "Arquiteto",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1283,
+    "palavra": "Pedreiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1284,
+    "palavra": "Mecânico",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1285,
+    "palavra": "Eletricista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1286,
+    "palavra": "Encanador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1287,
+    "palavra": "Marceneiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1288,
+    "palavra": "Pintor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1289,
+    "palavra": "Soldador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1290,
+    "palavra": "Técnico",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1291,
+    "palavra": "Programador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1292,
+    "palavra": "Designer",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1293,
+    "palavra": "Publicitário",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1294,
+    "palavra": "Jornalista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1295,
+    "palavra": "Fotógrafo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1296,
+    "palavra": "Cineasta",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1297,
+    "palavra": "Ator",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1298,
+    "palavra": "Cantor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1299,
+    "palavra": "Músico",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1300,
+    "palavra": "Dançarino",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1301,
+    "palavra": "Advogado",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1302,
+    "palavra": "Juiz",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1303,
+    "palavra": "Promotor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1304,
+    "palavra": "Defensor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1305,
+    "palavra": "Policial",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1306,
+    "palavra": "Bombeiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1307,
+    "palavra": "Militar",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1308,
+    "palavra": "Delegado",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1309,
+    "palavra": "Investigador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1310,
+    "palavra": "Segurança",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1311,
+    "palavra": "Vendedor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1312,
+    "palavra": "Caixa",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1313,
+    "palavra": "Gerente",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1314,
+    "palavra": "Empresário",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1315,
+    "palavra": "Empreendedor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1316,
+    "palavra": "Contador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1317,
+    "palavra": "Economista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1318,
+    "palavra": "Bancário",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1319,
+    "palavra": "Corretor",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1320,
+    "palavra": "Atendente",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1321,
+    "palavra": "Motorista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1322,
+    "palavra": "Caminhoneiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1323,
+    "palavra": "Piloto",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1324,
+    "palavra": "Marinheiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1325,
+    "palavra": "Maquinista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1326,
+    "palavra": "Carteiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1327,
+    "palavra": "Lixeiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1328,
+    "palavra": "Gari",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1329,
+    "palavra": "Faxineiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1330,
+    "palavra": "Jardineiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1331,
+    "palavra": "Cozinheiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1332,
+    "palavra": "Chef",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1333,
+    "palavra": "Garçom",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1334,
+    "palavra": "Padeiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1335,
+    "palavra": "Açougueiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1336,
+    "palavra": "Confeiteiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1337,
+    "palavra": "Barista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1338,
+    "palavra": "Bartender",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1339,
+    "palavra": "Sommelier",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1340,
+    "palavra": "Nutrólogo",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1341,
+    "palavra": "Cabeleireiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1342,
+    "palavra": "Barbeiro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1343,
+    "palavra": "Manicure",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1344,
+    "palavra": "Maquiador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1345,
+    "palavra": "Esteticista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1346,
+    "palavra": "Massagista",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1347,
+    "palavra": "Personal",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1348,
+    "palavra": "Atleta",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1349,
+    "palavra": "Treinador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1350,
+    "palavra": "Árbitro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1351,
+    "palavra": "Político",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1352,
+    "palavra": "Prefeito",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1353,
+    "palavra": "Governador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1354,
+    "palavra": "Presidente",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1355,
+    "palavra": "Vereador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1356,
+    "palavra": "Deputado",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1357,
+    "palavra": "Senador",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1358,
+    "palavra": "Diplomata",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1359,
+    "palavra": "Ministro",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1360,
+    "palavra": "Rei",
+    "categoria": "Profissão"
+  },
+  {
+    "id": 1361,
+    "palavra": "Relógio",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1362,
+    "palavra": "Anel",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1363,
+    "palavra": "Brinco",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1364,
+    "palavra": "Colar",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1365,
+    "palavra": "Pulseira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1366,
+    "palavra": "Tornozeleira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1367,
+    "palavra": "Corrente",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1368,
+    "palavra": "Pingente",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1369,
+    "palavra": "Piercing",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1370,
+    "palavra": "Alargador",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1371,
+    "palavra": "Óculos",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1372,
+    "palavra": "Lente",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1373,
+    "palavra": "Chapéu",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1374,
+    "palavra": "Boné",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1375,
+    "palavra": "Gorro",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1376,
+    "palavra": "Boina",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1377,
+    "palavra": "Viseira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1378,
+    "palavra": "Bandana",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1379,
+    "palavra": "Tiara",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1380,
+    "palavra": "Presilha",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1381,
+    "palavra": "Laço",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1382,
+    "palavra": "Xuxinha",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1383,
+    "palavra": "Grampo",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1384,
+    "palavra": "Cinto",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1385,
+    "palavra": "Suspensório",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1386,
+    "palavra": "Gravata",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1387,
+    "palavra": "Borboleta",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1388,
+    "palavra": "Cachecol",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1389,
+    "palavra": "Echarpe",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1390,
+    "palavra": "Lenço",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1391,
+    "palavra": "Luva",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1392,
+    "palavra": "Manguito",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1393,
+    "palavra": "Polaina",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1394,
+    "palavra": "Meia",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1395,
+    "palavra": "Bolsa",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1396,
+    "palavra": "Mochila",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1397,
+    "palavra": "Carteira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1398,
+    "palavra": "Pochete",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1399,
+    "palavra": "Maleta",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1400,
+    "palavra": "Mala",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1401,
+    "palavra": "Nécessaire",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1402,
+    "palavra": "Estojo",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1403,
+    "palavra": "Guarda-chuva",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1404,
+    "palavra": "Sombrinha",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1405,
+    "palavra": "Bengala",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1406,
+    "palavra": "Lupa",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1407,
+    "palavra": "Chaveiro",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1408,
+    "palavra": "Broche",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1409,
+    "palavra": "Bóton",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1410,
+    "palavra": "Pin",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1411,
+    "palavra": "Capa",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1412,
+    "palavra": "Cachimbo",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1413,
+    "palavra": "Charuto",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1414,
+    "palavra": "Isqueiro",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1415,
+    "palavra": "Caneleira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1416,
+    "palavra": "Joelheira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1417,
+    "palavra": "Cotoveleira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1418,
+    "palavra": "Capacete",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1419,
+    "palavra": "Viseira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1420,
+    "palavra": "Bandagem",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1421,
+    "palavra": "Faixa",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1422,
+    "palavra": "Medalha",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1423,
+    "palavra": "Troféu",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1424,
+    "palavra": "Crachá",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1425,
+    "palavra": "Coleira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1426,
+    "palavra": "Guia",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1427,
+    "palavra": "Focinheira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1428,
+    "palavra": "Corda",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1429,
+    "palavra": "Bússola",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1430,
+    "palavra": "Cantil",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1431,
+    "palavra": "Mochila",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1432,
+    "palavra": "Barraca",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1433,
+    "palavra": "Saco",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1434,
+    "palavra": "Isolante",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1435,
+    "palavra": "Lanterna",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1436,
+    "palavra": "Canivete",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1437,
+    "palavra": "Bussola",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1438,
+    "palavra": "Mosquetão",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1439,
+    "palavra": "Capinha",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1440,
+    "palavra": "Película",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1441,
+    "palavra": "Fone",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1442,
+    "palavra": "Carregador",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1443,
+    "palavra": "Tripé",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1444,
+    "palavra": "Lente",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1445,
+    "palavra": "Flash",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1446,
+    "palavra": "Gimbal",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1447,
+    "palavra": "Microfone",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1448,
+    "palavra": "Webcam",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1449,
+    "palavra": "Mousepad",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1450,
+    "palavra": "Teclado",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1451,
+    "palavra": "Pulseira",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1452,
+    "palavra": "Cadarço",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1453,
+    "palavra": "Palmilha",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1454,
+    "palavra": "Cinta",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1455,
+    "palavra": "Tala",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1456,
+    "palavra": "Muleta",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1457,
+    "palavra": "Órtese",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1458,
+    "palavra": "Prótese",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1459,
+    "palavra": "Andador",
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 1460,
+    "palavra": "Cadeira",
+    "categoria": "Acessórios"
+  }
+]

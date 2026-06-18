@@ -1,0 +1,9 @@
+<resources>
+    <color name="black_dark">#0D0D0D</color>
+    <color name="blue_dark">#121A2A</color>
+    <color name="blue_accent">#1F3B73</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_light">#CCCCCC</color>
+    <color name="card_hidden">#1E1E1E</color>
+    <color name="card_impostor">#B00020</color>
+</resources>
