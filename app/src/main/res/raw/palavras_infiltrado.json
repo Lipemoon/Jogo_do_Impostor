@@ -1,0 +1,3252 @@
+[
+  {
+    "id": 1,
+    "palavra_civil": "Flamengo",
+    "palavra_infiltrado": "Fluminense"
+  },
+  {
+    "id": 2,
+    "palavra_civil": "Corinthians",
+    "palavra_infiltrado": "Palmeiras"
+  },
+  {
+    "id": 3,
+    "palavra_civil": "Grêmio",
+    "palavra_infiltrado": "Internacional"
+  },
+  {
+    "id": 4,
+    "palavra_civil": "Santos",
+    "palavra_infiltrado": "São Paulo"
+  },
+  {
+    "id": 5,
+    "palavra_civil": "Vasco",
+    "palavra_infiltrado": "Botafogo"
+  },
+  {
+    "id": 6,
+    "palavra_civil": "Atlético-MG",
+    "palavra_infiltrado": "Cruzeiro"
+  },
+  {
+    "id": 7,
+    "palavra_civil": "Bahia",
+    "palavra_infiltrado": "Vitória"
+  },
+  {
+    "id": 8,
+    "palavra_civil": "Athletico-PR",
+    "palavra_infiltrado": "Coritiba"
+  },
+  {
+    "id": 9,
+    "palavra_civil": "Sport",
+    "palavra_infiltrado": "Náutico"
+  },
+  {
+    "id": 10,
+    "palavra_civil": "Ceará",
+    "palavra_infiltrado": "Fortaleza"
+  },
+  {
+    "id": 11,
+    "palavra_civil": "Barcelona",
+    "palavra_infiltrado": "Real Madrid"
+  },
+  {
+    "id": 12,
+    "palavra_civil": "Manchester City",
+    "palavra_infiltrado": "Manchester United"
+  },
+  {
+    "id": 13,
+    "palavra_civil": "Liverpool",
+    "palavra_infiltrado": "Chelsea"
+  },
+  {
+    "id": 14,
+    "palavra_civil": "Arsenal",
+    "palavra_infiltrado": "Tottenham"
+  },
+  {
+    "id": 15,
+    "palavra_civil": "Juventus",
+    "palavra_infiltrado": "Milan"
+  },
+  {
+    "id": 16,
+    "palavra_civil": "Inter de Milão",
+    "palavra_infiltrado": "Milan"
+  },
+  {
+    "id": 17,
+    "palavra_civil": "Bayern de Munique",
+    "palavra_infiltrado": "Borussia Dortmund"
+  },
+  {
+    "id": 18,
+    "palavra_civil": "PSG",
+    "palavra_infiltrado": "Olympique de Marseille"
+  },
+  {
+    "id": 19,
+    "palavra_civil": "Boca Juniors",
+    "palavra_infiltrado": "River Plate"
+  },
+  {
+    "id": 20,
+    "palavra_civil": "Benfica",
+    "palavra_infiltrado": "Porto"
+  },
+  {
+    "id": 21,
+    "palavra_civil": "Ajax",
+    "palavra_infiltrado": "PSV"
+  },
+  {
+    "id": 22,
+    "palavra_civil": "Napoli",
+    "palavra_infiltrado": "Roma"
+  },
+  {
+    "id": 23,
+    "palavra_civil": "Atlético de Madrid",
+    "palavra_infiltrado": "Real Madrid"
+  },
+  {
+    "id": 24,
+    "palavra_civil": "Sevilla",
+    "palavra_infiltrado": "Valencia"
+  },
+  {
+    "id": 25,
+    "palavra_civil": "Monaco",
+    "palavra_infiltrado": "Lyon"
+  },
+  {
+    "id": 26,
+    "palavra_civil": "Borussia Dortmund",
+    "palavra_infiltrado": "Schalke 04"
+  },
+  {
+    "id": 27,
+    "palavra_civil": "Galatasaray",
+    "palavra_infiltrado": "Fenerbahçe"
+  },
+  {
+    "id": 28,
+    "palavra_civil": "Celtic",
+    "palavra_infiltrado": "Rangers"
+  },
+  {
+    "id": 29,
+    "palavra_civil": "Porto",
+    "palavra_infiltrado": "Sporting"
+  },
+  {
+    "id": 30,
+    "palavra_civil": "Real Sociedad",
+    "palavra_infiltrado": "Athletic Bilbao"
+  },
+  {
+    "id": 31,
+    "palavra_civil": "Palmeiras",
+    "palavra_infiltrado": "Santos"
+  },
+  {
+    "id": 32,
+    "palavra_civil": "Fluminense",
+    "palavra_infiltrado": "Vasco"
+  },
+  {
+    "id": 33,
+    "palavra_civil": "Flamengo",
+    "palavra_infiltrado": "Vasco"
+  },
+  {
+    "id": 34,
+    "palavra_civil": "Corinthians",
+    "palavra_infiltrado": "Santos"
+  },
+  {
+    "id": 35,
+    "palavra_civil": "Grêmio",
+    "palavra_infiltrado": "Juventude"
+  },
+  {
+    "id": 36,
+    "palavra_civil": "Internacional",
+    "palavra_infiltrado": "Juventude"
+  },
+  {
+    "id": 37,
+    "palavra_civil": "Cruzeiro",
+    "palavra_infiltrado": "Atlético-MG"
+  },
+  {
+    "id": 38,
+    "palavra_civil": "Botafogo",
+    "palavra_infiltrado": "Flamengo"
+  },
+  {
+    "id": 39,
+    "palavra_civil": "São Paulo",
+    "palavra_infiltrado": "Palmeiras"
+  },
+  {
+    "id": 40,
+    "palavra_civil": "River Plate",
+    "palavra_infiltrado": "Racing"
+  },
+  {
+    "id": 41,
+    "palavra_civil": "Boca Juniors",
+    "palavra_infiltrado": "Independiente"
+  },
+  {
+    "id": 42,
+    "palavra_civil": "Chelsea",
+    "palavra_infiltrado": "Arsenal"
+  },
+  {
+    "id": 43,
+    "palavra_civil": "Liverpool",
+    "palavra_infiltrado": "Manchester City"
+  },
+  {
+    "id": 44,
+    "palavra_civil": "Tottenham",
+    "palavra_infiltrado": "West Ham"
+  },
+  {
+    "id": 45,
+    "palavra_civil": "Manchester United",
+    "palavra_infiltrado": "Liverpool"
+  },
+  {
+    "id": 46,
+    "palavra_civil": "Real Madrid",
+    "palavra_infiltrado": "Barcelona"
+  },
+  {
+    "id": 47,
+    "palavra_civil": "Milan",
+    "palavra_infiltrado": "Juventus"
+  },
+  {
+    "id": 48,
+    "palavra_civil": "Inter de Milão",
+    "palavra_infiltrado": "Juventus"
+  },
+  {
+    "id": 49,
+    "palavra_civil": "Bayern de Munique",
+    "palavra_infiltrado": "RB Leipzig"
+  },
+  {
+    "id": 50,
+    "palavra_civil": "PSG",
+    "palavra_infiltrado": "Monaco"
+  },
+  {
+    "id": 51,
+    "palavra_civil": "Brasil",
+    "palavra_infiltrado": "Argentina"
+  },
+  {
+    "id": 52,
+    "palavra_civil": "Portugal",
+    "palavra_infiltrado": "Espanha"
+  },
+  {
+    "id": 53,
+    "palavra_civil": "França",
+    "palavra_infiltrado": "Itália"
+  },
+  {
+    "id": 54,
+    "palavra_civil": "Alemanha",
+    "palavra_infiltrado": "Áustria"
+  },
+  {
+    "id": 55,
+    "palavra_civil": "Japão",
+    "palavra_infiltrado": "China"
+  },
+  {
+    "id": 56,
+    "palavra_civil": "Coreia do Sul",
+    "palavra_infiltrado": "Japão"
+  },
+  {
+    "id": 57,
+    "palavra_civil": "Estados Unidos",
+    "palavra_infiltrado": "Canadá"
+  },
+  {
+    "id": 58,
+    "palavra_civil": "México",
+    "palavra_infiltrado": "Brasil"
+  },
+  {
+    "id": 59,
+    "palavra_civil": "Inglaterra",
+    "palavra_infiltrado": "Irlanda"
+  },
+  {
+    "id": 60,
+    "palavra_civil": "Rússia",
+    "palavra_infiltrado": "Ucrânia"
+  },
+  {
+    "id": 61,
+    "palavra_civil": "Austrália",
+    "palavra_infiltrado": "Nova Zelândia"
+  },
+  {
+    "id": 62,
+    "palavra_civil": "Egito",
+    "palavra_infiltrado": "Marrocos"
+  },
+  {
+    "id": 63,
+    "palavra_civil": "Índia",
+    "palavra_infiltrado": "Paquistão"
+  },
+  {
+    "id": 64,
+    "palavra_civil": "Suécia",
+    "palavra_infiltrado": "Noruega"
+  },
+  {
+    "id": 65,
+    "palavra_civil": "Grécia",
+    "palavra_infiltrado": "Turquia"
+  },
+  {
+    "id": 66,
+    "palavra_civil": "Chile",
+    "palavra_infiltrado": "Argentina"
+  },
+  {
+    "id": 67,
+    "palavra_civil": "Colômbia",
+    "palavra_infiltrado": "Venezuela"
+  },
+  {
+    "id": 68,
+    "palavra_civil": "Peru",
+    "palavra_infiltrado": "Bolívia"
+  },
+  {
+    "id": 69,
+    "palavra_civil": "Holanda",
+    "palavra_infiltrado": "Bélgica"
+  },
+  {
+    "id": 70,
+    "palavra_civil": "Dinamarca",
+    "palavra_infiltrado": "Suécia"
+  },
+  {
+    "id": 71,
+    "palavra_civil": "Finlândia",
+    "palavra_infiltrado": "Noruega"
+  },
+  {
+    "id": 72,
+    "palavra_civil": "Islândia",
+    "palavra_infiltrado": "Noruega"
+  },
+  {
+    "id": 73,
+    "palavra_civil": "Suíça",
+    "palavra_infiltrado": "Áustria"
+  },
+  {
+    "id": 74,
+    "palavra_civil": "Polônia",
+    "palavra_infiltrado": "República Tcheca"
+  },
+  {
+    "id": 75,
+    "palavra_civil": "Hungria",
+    "palavra_infiltrado": "Romênia"
+  },
+  {
+    "id": 76,
+    "palavra_civil": "Croácia",
+    "palavra_infiltrado": "Sérvia"
+  },
+  {
+    "id": 77,
+    "palavra_civil": "Eslovênia",
+    "palavra_infiltrado": "Eslováquia"
+  },
+  {
+    "id": 78,
+    "palavra_civil": "Irã",
+    "palavra_infiltrado": "Iraque"
+  },
+  {
+    "id": 79,
+    "palavra_civil": "Arábia Saudita",
+    "palavra_infiltrado": "Emirados Árabes Unidos"
+  },
+  {
+    "id": 80,
+    "palavra_civil": "Israel",
+    "palavra_infiltrado": "Jordânia"
+  },
+  {
+    "id": 81,
+    "palavra_civil": "África do Sul",
+    "palavra_infiltrado": "Namíbia"
+  },
+  {
+    "id": 82,
+    "palavra_civil": "Nigéria",
+    "palavra_infiltrado": "Gana"
+  },
+  {
+    "id": 83,
+    "palavra_civil": "Quênia",
+    "palavra_infiltrado": "Tanzânia"
+  },
+  {
+    "id": 84,
+    "palavra_civil": "Etiópia",
+    "palavra_infiltrado": "Eritreia"
+  },
+  {
+    "id": 85,
+    "palavra_civil": "Senegal",
+    "palavra_infiltrado": "Costa do Marfim"
+  },
+  {
+    "id": 86,
+    "palavra_civil": "Camarões",
+    "palavra_infiltrado": "Nigéria"
+  },
+  {
+    "id": 87,
+    "palavra_civil": "Austrália",
+    "palavra_infiltrado": "África do Sul"
+  },
+  {
+    "id": 88,
+    "palavra_civil": "Brasil",
+    "palavra_infiltrado": "Uruguai"
+  },
+  {
+    "id": 89,
+    "palavra_civil": "Uruguai",
+    "palavra_infiltrado": "Argentina"
+  },
+  {
+    "id": 90,
+    "palavra_civil": "Equador",
+    "palavra_infiltrado": "Colômbia"
+  },
+  {
+    "id": 91,
+    "palavra_civil": "Paraguai",
+    "palavra_infiltrado": "Uruguai"
+  },
+  {
+    "id": 92,
+    "palavra_civil": "Bolívia",
+    "palavra_infiltrado": "Peru"
+  },
+  {
+    "id": 93,
+    "palavra_civil": "Canadá",
+    "palavra_infiltrado": "Estados Unidos"
+  },
+  {
+    "id": 94,
+    "palavra_civil": "México",
+    "palavra_infiltrado": "Estados Unidos"
+  },
+  {
+    "id": 95,
+    "palavra_civil": "Cuba",
+    "palavra_infiltrado": "República Dominicana"
+  },
+  {
+    "id": 96,
+    "palavra_civil": "Jamaica",
+    "palavra_infiltrado": "Bahamas"
+  },
+  {
+    "id": 97,
+    "palavra_civil": "China",
+    "palavra_infiltrado": "Coreia do Sul"
+  },
+  {
+    "id": 98,
+    "palavra_civil": "Tailândia",
+    "palavra_infiltrado": "Vietnã"
+  },
+  {
+    "id": 99,
+    "palavra_civil": "Indonésia",
+    "palavra_infiltrado": "Malásia"
+  },
+  {
+    "id": 100,
+    "palavra_civil": "Filipinas",
+    "palavra_infiltrado": "Indonésia"
+  },
+  {
+    "id": 101,
+    "palavra_civil": "Celular",
+    "palavra_infiltrado": "Tablet"
+  },
+  {
+    "id": 102,
+    "palavra_civil": "Computador",
+    "palavra_infiltrado": "Notebook"
+  },
+  {
+    "id": 103,
+    "palavra_civil": "Televisão",
+    "palavra_infiltrado": "Monitor"
+  },
+  {
+    "id": 104,
+    "palavra_civil": "Geladeira",
+    "palavra_infiltrado": "Freezer"
+  },
+  {
+    "id": 105,
+    "palavra_civil": "Sofá",
+    "palavra_infiltrado": "Poltrona"
+  },
+  {
+    "id": 106,
+    "palavra_civil": "Cama",
+    "palavra_infiltrado": "Colchão"
+  },
+  {
+    "id": 107,
+    "palavra_civil": "Garfo",
+    "palavra_infiltrado": "Faca"
+  },
+  {
+    "id": 108,
+    "palavra_civil": "Colher",
+    "palavra_infiltrado": "Concha"
+  },
+  {
+    "id": 109,
+    "palavra_civil": "Caneta",
+    "palavra_infiltrado": "Lápis"
+  },
+  {
+    "id": 110,
+    "palavra_civil": "Mochila",
+    "palavra_infiltrado": "Bolsa"
+  },
+  {
+    "id": 111,
+    "palavra_civil": "Guarda-chuva",
+    "palavra_infiltrado": "Guarda-sol"
+  },
+  {
+    "id": 112,
+    "palavra_civil": "Relógio",
+    "palavra_infiltrado": "Cronômetro"
+  },
+  {
+    "id": 113,
+    "palavra_civil": "Espelho",
+    "palavra_infiltrado": "Janela"
+  },
+  {
+    "id": 114,
+    "palavra_civil": "Controle remoto",
+    "palavra_infiltrado": "Videogame"
+  },
+  {
+    "id": 115,
+    "palavra_civil": "Copo",
+    "palavra_infiltrado": "Caneca"
+  },
+  {
+    "id": 116,
+    "palavra_civil": "Prato",
+    "palavra_infiltrado": "Bandeja"
+  },
+  {
+    "id": 117,
+    "palavra_civil": "Tesoura",
+    "palavra_infiltrado": "Alicate"
+  },
+  {
+    "id": 118,
+    "palavra_civil": "Vassoura",
+    "palavra_infiltrado": "Rodo"
+  },
+  {
+    "id": 119,
+    "palavra_civil": "Chave",
+    "palavra_infiltrado": "Cadeado"
+  },
+  {
+    "id": 120,
+    "palavra_civil": "Câmera",
+    "palavra_infiltrado": "Filmadora"
+  },
+  {
+    "id": 121,
+    "palavra_civil": "Fone de ouvido",
+    "palavra_infiltrado": "Headset"
+  },
+  {
+    "id": 122,
+    "palavra_civil": "Teclado",
+    "palavra_infiltrado": "Mouse"
+  },
+  {
+    "id": 123,
+    "palavra_civil": "Impressora",
+    "palavra_infiltrado": "Scanner"
+  },
+  {
+    "id": 124,
+    "palavra_civil": "Calculadora",
+    "palavra_infiltrado": "Computador"
+  },
+  {
+    "id": 125,
+    "palavra_civil": "Livro",
+    "palavra_infiltrado": "Caderno"
+  },
+  {
+    "id": 126,
+    "palavra_civil": "Agenda",
+    "palavra_infiltrado": "Calendário"
+  },
+  {
+    "id": 127,
+    "palavra_civil": "Carteira",
+    "palavra_infiltrado": "Porta-cartões"
+  },
+  {
+    "id": 128,
+    "palavra_civil": "Mala",
+    "palavra_infiltrado": "Mochila"
+  },
+  {
+    "id": 129,
+    "palavra_civil": "Travesseiro",
+    "palavra_infiltrado": "Almofada"
+  },
+  {
+    "id": 130,
+    "palavra_civil": "Cobertor",
+    "palavra_infiltrado": "Edredom"
+  },
+  {
+    "id": 131,
+    "palavra_civil": "Toalha",
+    "palavra_infiltrado": "Pano de prato"
+  },
+  {
+    "id": 132,
+    "palavra_civil": "Escova de dentes",
+    "palavra_infiltrado": "Pente"
+  },
+  {
+    "id": 133,
+    "palavra_civil": "Sabonete",
+    "palavra_infiltrado": "Shampoo"
+  },
+  {
+    "id": 134,
+    "palavra_civil": "Secador",
+    "palavra_infiltrado": "Chapinha"
+  },
+  {
+    "id": 135,
+    "palavra_civil": "Ferro de passar",
+    "palavra_infiltrado": "Tábua de passar"
+  },
+  {
+    "id": 136,
+    "palavra_civil": "Panela",
+    "palavra_infiltrado": "Frigideira"
+  },
+  {
+    "id": 137,
+    "palavra_civil": "Liquidificador",
+    "palavra_infiltrado": "Batedeira"
+  },
+  {
+    "id": 138,
+    "palavra_civil": "Chaleira",
+    "palavra_infiltrado": "Cafeteira"
+  },
+  {
+    "id": 139,
+    "palavra_civil": "Abridor de garrafa",
+    "palavra_infiltrado": "Saca-rolhas"
+  },
+  {
+    "id": 140,
+    "palavra_civil": "Martelo",
+    "palavra_infiltrado": "Marreta"
+  },
+  {
+    "id": 141,
+    "palavra_civil": "Chave de fenda",
+    "palavra_infiltrado": "Chave Philips"
+  },
+  {
+    "id": 142,
+    "palavra_civil": "Furadeira",
+    "palavra_infiltrado": "Parafusadeira"
+  },
+  {
+    "id": 143,
+    "palavra_civil": "Lanterna",
+    "palavra_infiltrado": "Abajur"
+  },
+  {
+    "id": 144,
+    "palavra_civil": "Lâmpada",
+    "palavra_infiltrado": "Vela"
+  },
+  {
+    "id": 145,
+    "palavra_civil": "Régua",
+    "palavra_infiltrado": "Trena"
+  },
+  {
+    "id": 146,
+    "palavra_civil": "Caderno",
+    "palavra_infiltrado": "Bloco de notas"
+  },
+  {
+    "id": 147,
+    "palavra_civil": "Grampeador",
+    "palavra_infiltrado": "Furador"
+  },
+  {
+    "id": 148,
+    "palavra_civil": "Caixa",
+    "palavra_infiltrado": "Gaveta"
+  },
+  {
+    "id": 149,
+    "palavra_civil": "Vaso",
+    "palavra_infiltrado": "Cachepot"
+  },
+  {
+    "id": 150,
+    "palavra_civil": "Cortina",
+    "palavra_infiltrado": "Persiana"
+  },
+  {
+    "id": 151,
+    "palavra_civil": "Restaurante",
+    "palavra_infiltrado": "Lanchonete"
+  },
+  {
+    "id": 152,
+    "palavra_civil": "Padaria",
+    "palavra_infiltrado": "Confeitaria"
+  },
+  {
+    "id": 153,
+    "palavra_civil": "Supermercado",
+    "palavra_infiltrado": "Atacadão"
+  },
+  {
+    "id": 154,
+    "palavra_civil": "Shopping",
+    "palavra_infiltrado": "Galeria"
+  },
+  {
+    "id": 155,
+    "palavra_civil": "Farmácia",
+    "palavra_infiltrado": "Drogaria"
+  },
+  {
+    "id": 156,
+    "palavra_civil": "Hospital",
+    "palavra_infiltrado": "Clínica"
+  },
+  {
+    "id": 157,
+    "palavra_civil": "Academia",
+    "palavra_infiltrado": "Clube"
+  },
+  {
+    "id": 158,
+    "palavra_civil": "Escola",
+    "palavra_infiltrado": "Faculdade"
+  },
+  {
+    "id": 159,
+    "palavra_civil": "Cinema",
+    "palavra_infiltrado": "Teatro"
+  },
+  {
+    "id": 160,
+    "palavra_civil": "Bar",
+    "palavra_infiltrado": "Balada"
+  },
+  {
+    "id": 161,
+    "palavra_civil": "Hotel",
+    "palavra_infiltrado": "Pousada"
+  },
+  {
+    "id": 162,
+    "palavra_civil": "Banco",
+    "palavra_infiltrado": "Lotérica"
+  },
+  {
+    "id": 163,
+    "palavra_civil": "Biblioteca",
+    "palavra_infiltrado": "Livraria"
+  },
+  {
+    "id": 164,
+    "palavra_civil": "Oficina",
+    "palavra_infiltrado": "Borracharia"
+  },
+  {
+    "id": 165,
+    "palavra_civil": "Cafeteria",
+    "palavra_infiltrado": "Padaria"
+  },
+  {
+    "id": 166,
+    "palavra_civil": "Mercado",
+    "palavra_infiltrado": "Feira"
+  },
+  {
+    "id": 167,
+    "palavra_civil": "Aeroporto",
+    "palavra_infiltrado": "Rodoviária"
+  },
+  {
+    "id": 168,
+    "palavra_civil": "Museu",
+    "palavra_infiltrado": "Galeria"
+  },
+  {
+    "id": 169,
+    "palavra_civil": "Igreja",
+    "palavra_infiltrado": "Catedral"
+  },
+  {
+    "id": 170,
+    "palavra_civil": "Pet shop",
+    "palavra_infiltrado": "Veterinária"
+  },
+  {
+    "id": 171,
+    "palavra_civil": "Posto de gasolina",
+    "palavra_infiltrado": "Oficina"
+  },
+  {
+    "id": 172,
+    "palavra_civil": "Salão de beleza",
+    "palavra_infiltrado": "Barbearia"
+  },
+  {
+    "id": 173,
+    "palavra_civil": "Sorveteria",
+    "palavra_infiltrado": "Açaíteria"
+  },
+  {
+    "id": 174,
+    "palavra_civil": "Boate",
+    "palavra_infiltrado": "Casa de shows"
+  },
+  {
+    "id": 175,
+    "palavra_civil": "Estádio",
+    "palavra_infiltrado": "Arena"
+  },
+  {
+    "id": 176,
+    "palavra_civil": "Parque",
+    "palavra_infiltrado": "Praça"
+  },
+  {
+    "id": 177,
+    "palavra_civil": "Zoológico",
+    "palavra_infiltrado": "Aquário"
+  },
+  {
+    "id": 178,
+    "palavra_civil": "Universidade",
+    "palavra_infiltrado": "Escola técnica"
+  },
+  {
+    "id": 179,
+    "palavra_civil": "Creche",
+    "palavra_infiltrado": "Escola"
+  },
+  {
+    "id": 180,
+    "palavra_civil": "Consultório",
+    "palavra_infiltrado": "Clínica"
+  },
+  {
+    "id": 181,
+    "palavra_civil": "Laboratório",
+    "palavra_infiltrado": "Hospital"
+  },
+  {
+    "id": 182,
+    "palavra_civil": "Delegacia",
+    "palavra_infiltrado": "Quartel"
+  },
+  {
+    "id": 183,
+    "palavra_civil": "Prefeitura",
+    "palavra_infiltrado": "Câmara municipal"
+  },
+  {
+    "id": 184,
+    "palavra_civil": "Cartório",
+    "palavra_infiltrado": "Fórum"
+  },
+  {
+    "id": 185,
+    "palavra_civil": "Correios",
+    "palavra_infiltrado": "Transportadora"
+  },
+  {
+    "id": 186,
+    "palavra_civil": "Lavanderia",
+    "palavra_infiltrado": "Tinturaria"
+  },
+  {
+    "id": 187,
+    "palavra_civil": "Floricultura",
+    "palavra_infiltrado": "Jardinagem"
+  },
+  {
+    "id": 188,
+    "palavra_civil": "Pet shop",
+    "palavra_infiltrado": "Canil"
+  },
+  {
+    "id": 189,
+    "palavra_civil": "Restaurante",
+    "palavra_infiltrado": "Buffet"
+  },
+  {
+    "id": 190,
+    "palavra_civil": "Churrascaria",
+    "palavra_infiltrado": "Pizzaria"
+  },
+  {
+    "id": 191,
+    "palavra_civil": "Hamburgueria",
+    "palavra_infiltrado": "Lanchonete"
+  },
+  {
+    "id": 192,
+    "palavra_civil": "Cervejaria",
+    "palavra_infiltrado": "Pub"
+  },
+  {
+    "id": 193,
+    "palavra_civil": "Café",
+    "palavra_infiltrado": "Cafeteria"
+  },
+  {
+    "id": 194,
+    "palavra_civil": "Loja de roupas",
+    "palavra_infiltrado": "Loja de calçados"
+  },
+  {
+    "id": 195,
+    "palavra_civil": "Loja de eletrônicos",
+    "palavra_infiltrado": "Assistência técnica"
+  },
+  {
+    "id": 196,
+    "palavra_civil": "Ferragem",
+    "palavra_infiltrado": "Material de construção"
+  },
+  {
+    "id": 197,
+    "palavra_civil": "Posto de saúde",
+    "palavra_infiltrado": "Hospital"
+  },
+  {
+    "id": 198,
+    "palavra_civil": "Asilo",
+    "palavra_infiltrado": "Casa de repouso"
+  },
+  {
+    "id": 199,
+    "palavra_civil": "Agência de viagens",
+    "palavra_infiltrado": "Hotel"
+  },
+  {
+    "id": 200,
+    "palavra_civil": "Estúdio de tatuagem",
+    "palavra_infiltrado": "Barbearia"
+  },
+  {
+    "id": 201,
+    "palavra_civil": "Batman",
+    "palavra_infiltrado": "Homem-Aranha"
+  },
+  {
+    "id": 202,
+    "palavra_civil": "Superman",
+    "palavra_infiltrado": "Homem de Ferro"
+  },
+  {
+    "id": 203,
+    "palavra_civil": "Hulk",
+    "palavra_infiltrado": "Thor"
+  },
+  {
+    "id": 204,
+    "palavra_civil": "Capitão América",
+    "palavra_infiltrado": "Soldado Invernal"
+  },
+  {
+    "id": 205,
+    "palavra_civil": "Mulher-Maravilha",
+    "palavra_infiltrado": "Supergirl"
+  },
+  {
+    "id": 206,
+    "palavra_civil": "Flash",
+    "palavra_infiltrado": "Mercúrio"
+  },
+  {
+    "id": 207,
+    "palavra_civil": "Aquaman",
+    "palavra_infiltrado": "Namor"
+  },
+  {
+    "id": 208,
+    "palavra_civil": "Wolverine",
+    "palavra_infiltrado": "Deadpool"
+  },
+  {
+    "id": 209,
+    "palavra_civil": "Homem-Aranha",
+    "palavra_infiltrado": "Demolidor"
+  },
+  {
+    "id": 210,
+    "palavra_civil": "Pantera Negra",
+    "palavra_infiltrado": "Aquaman"
+  },
+  {
+    "id": 211,
+    "palavra_civil": "Doutor Estranho",
+    "palavra_infiltrado": "Feiticeira Escarlate"
+  },
+  {
+    "id": 212,
+    "palavra_civil": "Lanterna Verde",
+    "palavra_infiltrado": "Flash"
+  },
+  {
+    "id": 213,
+    "palavra_civil": "Homem de Ferro",
+    "palavra_infiltrado": "Batman"
+  },
+  {
+    "id": 214,
+    "palavra_civil": "Capitão América",
+    "palavra_infiltrado": "Superman"
+  },
+  {
+    "id": 215,
+    "palavra_civil": "Gavião Arqueiro",
+    "palavra_infiltrado": "Arqueiro Verde"
+  },
+  {
+    "id": 216,
+    "palavra_civil": "Ciborgue",
+    "palavra_infiltrado": "Visão"
+  },
+  {
+    "id": 217,
+    "palavra_civil": "Shazam",
+    "palavra_infiltrado": "Superman"
+  },
+  {
+    "id": 218,
+    "palavra_civil": "Homem-Formiga",
+    "palavra_infiltrado": "Vespa"
+  },
+  {
+    "id": 219,
+    "palavra_civil": "Thor",
+    "palavra_infiltrado": "Hércules"
+  },
+  {
+    "id": 220,
+    "palavra_civil": "Capitã Marvel",
+    "palavra_infiltrado": "Supergirl"
+  },
+  {
+    "id": 221,
+    "palavra_civil": "Viúva Negra",
+    "palavra_infiltrado": "Mulher-Maravilha"
+  },
+  {
+    "id": 222,
+    "palavra_civil": "Superman",
+    "palavra_infiltrado": "Shazam"
+  },
+  {
+    "id": 223,
+    "palavra_civil": "Batman",
+    "palavra_infiltrado": "Arqueiro Verde"
+  },
+  {
+    "id": 224,
+    "palavra_civil": "Flash",
+    "palavra_infiltrado": "Superman"
+  },
+  {
+    "id": 225,
+    "palavra_civil": "Aquaman",
+    "palavra_infiltrado": "Namor"
+  },
+  {
+    "id": 226,
+    "palavra_civil": "Tempestade",
+    "palavra_infiltrado": "Jean Grey"
+  },
+  {
+    "id": 227,
+    "palavra_civil": "Ciclope",
+    "palavra_infiltrado": "Wolverine"
+  },
+  {
+    "id": 228,
+    "palavra_civil": "Gambit",
+    "palavra_infiltrado": "Noturno"
+  },
+  {
+    "id": 229,
+    "palavra_civil": "Ravena",
+    "palavra_infiltrado": "Estelar"
+  },
+  {
+    "id": 230,
+    "palavra_civil": "Mutano",
+    "palavra_infiltrado": "Ciborgue"
+  },
+  {
+    "id": 231,
+    "palavra_civil": "Robin",
+    "palavra_infiltrado": "Asa Noturna"
+  },
+  {
+    "id": 232,
+    "palavra_civil": "Batgirl",
+    "palavra_infiltrado": "Supergirl"
+  },
+  {
+    "id": 233,
+    "palavra_civil": "Canário Negro",
+    "palavra_infiltrado": "Mulher-Maravilha"
+  },
+  {
+    "id": 234,
+    "palavra_civil": "Besouro Azul",
+    "palavra_infiltrado": "Ciborgue"
+  },
+  {
+    "id": 235,
+    "palavra_civil": "Homem de Ferro",
+    "palavra_infiltrado": "Ciborgue"
+  },
+  {
+    "id": 236,
+    "palavra_civil": "Pantera Negra",
+    "palavra_infiltrado": "Capitão América"
+  },
+  {
+    "id": 237,
+    "palavra_civil": "Homem-Aranha",
+    "palavra_infiltrado": "Miles Morales"
+  },
+  {
+    "id": 238,
+    "palavra_civil": "Miles Morales",
+    "palavra_infiltrado": "Homem-Aranha"
+  },
+  {
+    "id": 239,
+    "palavra_civil": "Doutor Estranho",
+    "palavra_infiltrado": "Doutor Fate"
+  },
+  {
+    "id": 240,
+    "palavra_civil": "Thor",
+    "palavra_infiltrado": "Shazam"
+  },
+  {
+    "id": 241,
+    "palavra_civil": "Hulk",
+    "palavra_infiltrado": "Abominável"
+  },
+  {
+    "id": 242,
+    "palavra_civil": "Wolverine",
+    "palavra_infiltrado": "X-23"
+  },
+  {
+    "id": 243,
+    "palavra_civil": "Deadpool",
+    "palavra_infiltrado": "Wolverine"
+  },
+  {
+    "id": 244,
+    "palavra_civil": "Justiceiro",
+    "palavra_infiltrado": "Demolidor"
+  },
+  {
+    "id": 245,
+    "palavra_civil": "Luke Cage",
+    "palavra_infiltrado": "Punho de Ferro"
+  },
+  {
+    "id": 246,
+    "palavra_civil": "Jessica Jones",
+    "palavra_infiltrado": "Elektra"
+  },
+  {
+    "id": 247,
+    "palavra_civil": "Motoqueiro Fantasma",
+    "palavra_infiltrado": "Blade"
+  },
+  {
+    "id": 248,
+    "palavra_civil": "Blade",
+    "palavra_infiltrado": "Morbius"
+  },
+  {
+    "id": 249,
+    "palavra_civil": "Hellboy",
+    "palavra_infiltrado": "Constantine"
+  },
+  {
+    "id": 250,
+    "palavra_civil": "Invencível",
+    "palavra_infiltrado": "Homelander"
+  },
+  {
+    "id": 251,
+    "palavra_civil": "Coringa",
+    "palavra_infiltrado": "Charada"
+  },
+  {
+    "id": 252,
+    "palavra_civil": "Thanos",
+    "palavra_infiltrado": "Darkseid"
+  },
+  {
+    "id": 253,
+    "palavra_civil": "Loki",
+    "palavra_infiltrado": "Ultron"
+  },
+  {
+    "id": 254,
+    "palavra_civil": "Duende Verde",
+    "palavra_infiltrado": "Doutor Octopus"
+  },
+  {
+    "id": 255,
+    "palavra_civil": "Venom",
+    "palavra_infiltrado": "Carnificina"
+  },
+  {
+    "id": 256,
+    "palavra_civil": "Magneto",
+    "palavra_infiltrado": "Doutor Destino"
+  },
+  {
+    "id": 257,
+    "palavra_civil": "Lex Luthor",
+    "palavra_infiltrado": "Rei do Crime"
+  },
+  {
+    "id": 258,
+    "palavra_civil": "Arlequina",
+    "palavra_infiltrado": "Hera Venenosa"
+  },
+  {
+    "id": 259,
+    "palavra_civil": "Malévola",
+    "palavra_infiltrado": "Cruella"
+  },
+  {
+    "id": 260,
+    "palavra_civil": "Voldemort",
+    "palavra_infiltrado": "Grindelwald"
+  },
+  {
+    "id": 261,
+    "palavra_civil": "Sauron",
+    "palavra_infiltrado": "Saruman"
+  },
+  {
+    "id": 262,
+    "palavra_civil": "Darth Vader",
+    "palavra_infiltrado": "Darth Sidious"
+  },
+  {
+    "id": 263,
+    "palavra_civil": "Killmonger",
+    "palavra_infiltrado": "Caveira Vermelha"
+  },
+  {
+    "id": 264,
+    "palavra_civil": "Hela",
+    "palavra_infiltrado": "Thanos"
+  },
+  {
+    "id": 265,
+    "palavra_civil": "Mysterio",
+    "palavra_infiltrado": "Duende Verde"
+  },
+  {
+    "id": 266,
+    "palavra_civil": "Bane",
+    "palavra_infiltrado": "Coringa"
+  },
+  {
+    "id": 267,
+    "palavra_civil": "Pinguim",
+    "palavra_infiltrado": "Charada"
+  },
+  {
+    "id": 268,
+    "palavra_civil": "Frieza",
+    "palavra_infiltrado": "Cell"
+  },
+  {
+    "id": 269,
+    "palavra_civil": "Majin Boo",
+    "palavra_infiltrado": "Cell"
+  },
+  {
+    "id": 270,
+    "palavra_civil": "Scar",
+    "palavra_infiltrado": "Jafar"
+  },
+  {
+    "id": 271,
+    "palavra_civil": "Ursula",
+    "palavra_infiltrado": "Malévola"
+  },
+  {
+    "id": 272,
+    "palavra_civil": "Jafar",
+    "palavra_infiltrado": "Hades"
+  },
+  {
+    "id": 273,
+    "palavra_civil": "Hades",
+    "palavra_infiltrado": "Zeus"
+  },
+  {
+    "id": 274,
+    "palavra_civil": "Cruella",
+    "palavra_infiltrado": "Rainha Má"
+  },
+  {
+    "id": 275,
+    "palavra_civil": "Rainha Má",
+    "palavra_infiltrado": "Malévola"
+  },
+  {
+    "id": 276,
+    "palavra_civil": "Drácula",
+    "palavra_infiltrado": "Frankenstein"
+  },
+  {
+    "id": 277,
+    "palavra_civil": "Godzilla",
+    "palavra_infiltrado": "King Kong"
+  },
+  {
+    "id": 278,
+    "palavra_civil": "T-800",
+    "palavra_infiltrado": "T-1000"
+  },
+  {
+    "id": 279,
+    "palavra_civil": "Agent Smith",
+    "palavra_infiltrado": "Ultron"
+  },
+  {
+    "id": 280,
+    "palavra_civil": "Coringa",
+    "palavra_infiltrado": "Pinguim"
+  },
+  {
+    "id": 281,
+    "palavra_civil": "Charada",
+    "palavra_infiltrado": "Pinguim"
+  },
+  {
+    "id": 282,
+    "palavra_civil": "Duas-Caras",
+    "palavra_infiltrado": "Coringa"
+  },
+  {
+    "id": 283,
+    "palavra_civil": "Espantalho",
+    "palavra_infiltrado": "Charada"
+  },
+  {
+    "id": 284,
+    "palavra_civil": "Ra's al Ghul",
+    "palavra_infiltrado": "Bane"
+  },
+  {
+    "id": 285,
+    "palavra_civil": "Exterminador",
+    "palavra_infiltrado": "Robocop"
+  },
+  {
+    "id": 286,
+    "palavra_civil": "Megatron",
+    "palavra_infiltrado": "Starscream"
+  },
+  {
+    "id": 287,
+    "palavra_civil": "Mestre dos Magos",
+    "palavra_infiltrado": "Skeletor"
+  },
+  {
+    "id": 288,
+    "palavra_civil": "Skeletor",
+    "palavra_infiltrado": "Hordak"
+  },
+  {
+    "id": 289,
+    "palavra_civil": "Mumm-Ra",
+    "palavra_infiltrado": "Skeletor"
+  },
+  {
+    "id": 290,
+    "palavra_civil": "Aku",
+    "palavra_infiltrado": "Mumm-Ra"
+  },
+  {
+    "id": 291,
+    "palavra_civil": "Vilgax",
+    "palavra_infiltrado": "Doutor Destino"
+  },
+  {
+    "id": 292,
+    "palavra_civil": "Homelander",
+    "palavra_infiltrado": "Omni-Man"
+  },
+  {
+    "id": 293,
+    "palavra_civil": "Omni-Man",
+    "palavra_infiltrado": "Battle Beast"
+  },
+  {
+    "id": 294,
+    "palavra_civil": "Dio",
+    "palavra_infiltrado": "Kars"
+  },
+  {
+    "id": 295,
+    "palavra_civil": "Dio",
+    "palavra_infiltrado": "Diavolo"
+  },
+  {
+    "id": 296,
+    "palavra_civil": "Aizen",
+    "palavra_infiltrado": "Madara"
+  },
+  {
+    "id": 297,
+    "palavra_civil": "Madara",
+    "palavra_infiltrado": "Obito"
+  },
+  {
+    "id": 298,
+    "palavra_civil": "Orochimaru",
+    "palavra_infiltrado": "Kabuto"
+  },
+  {
+    "id": 299,
+    "palavra_civil": "Pain",
+    "palavra_infiltrado": "Madara"
+  },
+  {
+    "id": 300,
+    "palavra_civil": "Cell",
+    "palavra_infiltrado": "Frieza"
+  },
+  {
+    "id": 301,
+    "palavra_civil": "Cachorro",
+    "palavra_infiltrado": "Lobo"
+  },
+  {
+    "id": 302,
+    "palavra_civil": "Gato",
+    "palavra_infiltrado": "Tigre"
+  },
+  {
+    "id": 303,
+    "palavra_civil": "Leão",
+    "palavra_infiltrado": "Tigre"
+  },
+  {
+    "id": 304,
+    "palavra_civil": "Onça",
+    "palavra_infiltrado": "Leopardo"
+  },
+  {
+    "id": 305,
+    "palavra_civil": "Cavalo",
+    "palavra_infiltrado": "Zebra"
+  },
+  {
+    "id": 306,
+    "palavra_civil": "Coelho",
+    "palavra_infiltrado": "Lebre"
+  },
+  {
+    "id": 307,
+    "palavra_civil": "Jacaré",
+    "palavra_infiltrado": "Crocodilo"
+  },
+  {
+    "id": 308,
+    "palavra_civil": "Cobra",
+    "palavra_infiltrado": "Lagarto"
+  },
+  {
+    "id": 309,
+    "palavra_civil": "Águia",
+    "palavra_infiltrado": "Falcão"
+  },
+  {
+    "id": 310,
+    "palavra_civil": "Papagaio",
+    "palavra_infiltrado": "Arara"
+  },
+  {
+    "id": 311,
+    "palavra_civil": "Golfinho",
+    "palavra_infiltrado": "Baleia"
+  },
+  {
+    "id": 312,
+    "palavra_civil": "Tubarão",
+    "palavra_infiltrado": "Orca"
+  },
+  {
+    "id": 313,
+    "palavra_civil": "Urso",
+    "palavra_infiltrado": "Panda"
+  },
+  {
+    "id": 314,
+    "palavra_civil": "Macaco",
+    "palavra_infiltrado": "Gorila"
+  },
+  {
+    "id": 315,
+    "palavra_civil": "Galinha",
+    "palavra_infiltrado": "Pato"
+  },
+  {
+    "id": 316,
+    "palavra_civil": "Rato",
+    "palavra_infiltrado": "Hamster"
+  },
+  {
+    "id": 317,
+    "palavra_civil": "Abelha",
+    "palavra_infiltrado": "Vespa"
+  },
+  {
+    "id": 318,
+    "palavra_civil": "Borboleta",
+    "palavra_infiltrado": "Mariposa"
+  },
+  {
+    "id": 319,
+    "palavra_civil": "Camelo",
+    "palavra_infiltrado": "Dromedário"
+  },
+  {
+    "id": 320,
+    "palavra_civil": "Rinoceronte",
+    "palavra_infiltrado": "Hipopótamo"
+  },
+  {
+    "id": 321,
+    "palavra_civil": "Girafa",
+    "palavra_infiltrado": "Avestruz"
+  },
+  {
+    "id": 322,
+    "palavra_civil": "Elefante",
+    "palavra_infiltrado": "Mamute"
+  },
+  {
+    "id": 323,
+    "palavra_civil": "Cervo",
+    "palavra_infiltrado": "Alce"
+  },
+  {
+    "id": 324,
+    "palavra_civil": "Raposa",
+    "palavra_infiltrado": "Coiote"
+  },
+  {
+    "id": 325,
+    "palavra_civil": "Lontra",
+    "palavra_infiltrado": "Castor"
+  },
+  {
+    "id": 326,
+    "palavra_civil": "Foca",
+    "palavra_infiltrado": "Leão-marinho"
+  },
+  {
+    "id": 327,
+    "palavra_civil": "Pinguim",
+    "palavra_infiltrado": "Pato"
+  },
+  {
+    "id": 328,
+    "palavra_civil": "Flamingo",
+    "palavra_infiltrado": "Garça"
+  },
+  {
+    "id": 329,
+    "palavra_civil": "Coruja",
+    "palavra_infiltrado": "Morcego"
+  },
+  {
+    "id": 330,
+    "palavra_civil": "Pavão",
+    "palavra_infiltrado": "Peru"
+  },
+  {
+    "id": 331,
+    "palavra_civil": "Cisne",
+    "palavra_infiltrado": "Ganso"
+  },
+  {
+    "id": 332,
+    "palavra_civil": "Tartaruga",
+    "palavra_infiltrado": "Jabuti"
+  },
+  {
+    "id": 333,
+    "palavra_civil": "Sapo",
+    "palavra_infiltrado": "Rã"
+  },
+  {
+    "id": 334,
+    "palavra_civil": "Salamandra",
+    "palavra_infiltrado": "Lagarto"
+  },
+  {
+    "id": 335,
+    "palavra_civil": "Camaleão",
+    "palavra_infiltrado": "Iguana"
+  },
+  {
+    "id": 336,
+    "palavra_civil": "Aranha",
+    "palavra_infiltrado": "Escorpião"
+  },
+  {
+    "id": 337,
+    "palavra_civil": "Formiga",
+    "palavra_infiltrado": "Cupim"
+  },
+  {
+    "id": 338,
+    "palavra_civil": "Barata",
+    "palavra_infiltrado": "Besouro"
+  },
+  {
+    "id": 339,
+    "palavra_civil": "Mosquito",
+    "palavra_infiltrado": "Mosca"
+  },
+  {
+    "id": 340,
+    "palavra_civil": "Grilo",
+    "palavra_infiltrado": "Gafanhoto"
+  },
+  {
+    "id": 341,
+    "palavra_civil": "Polvo",
+    "palavra_infiltrado": "Lula"
+  },
+  {
+    "id": 342,
+    "palavra_civil": "Caranguejo",
+    "palavra_infiltrado": "Lagosta"
+  },
+  {
+    "id": 343,
+    "palavra_civil": "Camarão",
+    "palavra_infiltrado": "Krill"
+  },
+  {
+    "id": 344,
+    "palavra_civil": "Água-viva",
+    "palavra_infiltrado": "Anêmona"
+  },
+  {
+    "id": 345,
+    "palavra_civil": "Cavalo-marinho",
+    "palavra_infiltrado": "Peixe"
+  },
+  {
+    "id": 346,
+    "palavra_civil": "Baleia",
+    "palavra_infiltrado": "Orca"
+  },
+  {
+    "id": 347,
+    "palavra_civil": "Tubarão",
+    "palavra_infiltrado": "Peixe-espada"
+  },
+  {
+    "id": 348,
+    "palavra_civil": "Pantera",
+    "palavra_infiltrado": "Onça"
+  },
+  {
+    "id": 349,
+    "palavra_civil": "Hiena",
+    "palavra_infiltrado": "Lobo"
+  },
+  {
+    "id": 350,
+    "palavra_civil": "Chacal",
+    "palavra_infiltrado": "Raposa"
+  },
+  {
+    "id": 351,
+    "palavra_civil": "Pizza",
+    "palavra_infiltrado": "Lasanha"
+  },
+  {
+    "id": 352,
+    "palavra_civil": "Hambúrguer",
+    "palavra_infiltrado": "Cachorro-quente"
+  },
+  {
+    "id": 353,
+    "palavra_civil": "Sushi",
+    "palavra_infiltrado": "Temaki"
+  },
+  {
+    "id": 354,
+    "palavra_civil": "Arroz",
+    "palavra_infiltrado": "Risoto"
+  },
+  {
+    "id": 355,
+    "palavra_civil": "Feijão",
+    "palavra_infiltrado": "Lentilha"
+  },
+  {
+    "id": 356,
+    "palavra_civil": "Macarrão",
+    "palavra_infiltrado": "Espaguete"
+  },
+  {
+    "id": 357,
+    "palavra_civil": "Batata frita",
+    "palavra_infiltrado": "Mandioca frita"
+  },
+  {
+    "id": 358,
+    "palavra_civil": "Chocolate",
+    "palavra_infiltrado": "Brigadeiro"
+  },
+  {
+    "id": 359,
+    "palavra_civil": "Sorvete",
+    "palavra_infiltrado": "Açaí"
+  },
+  {
+    "id": 360,
+    "palavra_civil": "Bolo",
+    "palavra_infiltrado": "Torta"
+  },
+  {
+    "id": 361,
+    "palavra_civil": "Pipoca",
+    "palavra_infiltrado": "Salgadinho"
+  },
+  {
+    "id": 362,
+    "palavra_civil": "Hambúrguer",
+    "palavra_infiltrado": "Sanduíche"
+  },
+  {
+    "id": 363,
+    "palavra_civil": "Pastel",
+    "palavra_infiltrado": "Coxinha"
+  },
+  {
+    "id": 364,
+    "palavra_civil": "Pão de queijo",
+    "palavra_infiltrado": "Tapioca"
+  },
+  {
+    "id": 365,
+    "palavra_civil": "Churrasco",
+    "palavra_infiltrado": "Espetinho"
+  },
+  {
+    "id": 366,
+    "palavra_civil": "Hot dog",
+    "palavra_infiltrado": "Hambúrguer"
+  },
+  {
+    "id": 367,
+    "palavra_civil": "Panqueca",
+    "palavra_infiltrado": "Crepe"
+  },
+  {
+    "id": 368,
+    "palavra_civil": "Waffle",
+    "palavra_infiltrado": "Panqueca"
+  },
+  {
+    "id": 369,
+    "palavra_civil": "Mousse",
+    "palavra_infiltrado": "Pudim"
+  },
+  {
+    "id": 370,
+    "palavra_civil": "Melancia",
+    "palavra_infiltrado": "Melão"
+  },
+  {
+    "id": 371,
+    "palavra_civil": "Manga",
+    "palavra_infiltrado": "Mamão"
+  },
+  {
+    "id": 372,
+    "palavra_civil": "Banana",
+    "palavra_infiltrado": "Abacate"
+  },
+  {
+    "id": 373,
+    "palavra_civil": "Morango",
+    "palavra_infiltrado": "Framboesa"
+  },
+  {
+    "id": 374,
+    "palavra_civil": "Uva",
+    "palavra_infiltrado": "Cereja"
+  },
+  {
+    "id": 375,
+    "palavra_civil": "Laranja",
+    "palavra_infiltrado": "Tangerina"
+  },
+  {
+    "id": 376,
+    "palavra_civil": "Limão",
+    "palavra_infiltrado": "Laranja"
+  },
+  {
+    "id": 377,
+    "palavra_civil": "Maçã",
+    "palavra_infiltrado": "Pera"
+  },
+  {
+    "id": 378,
+    "palavra_civil": "Abacaxi",
+    "palavra_infiltrado": "Melancia"
+  },
+  {
+    "id": 379,
+    "palavra_civil": "Açaí",
+    "palavra_infiltrado": "Sorvete"
+  },
+  {
+    "id": 380,
+    "palavra_civil": "Iogurte",
+    "palavra_infiltrado": "Pudim"
+  },
+  {
+    "id": 381,
+    "palavra_civil": "Queijo",
+    "palavra_infiltrado": "Presunto"
+  },
+  {
+    "id": 382,
+    "palavra_civil": "Mortadela",
+    "palavra_infiltrado": "Salame"
+  },
+  {
+    "id": 383,
+    "palavra_civil": "Salsicha",
+    "palavra_infiltrado": "Linguiça"
+  },
+  {
+    "id": 384,
+    "palavra_civil": "Bacon",
+    "palavra_infiltrado": "Presunto"
+  },
+  {
+    "id": 385,
+    "palavra_civil": "Ovo",
+    "palavra_infiltrado": "Queijo"
+  },
+  {
+    "id": 386,
+    "palavra_civil": "Frango",
+    "palavra_infiltrado": "Peru"
+  },
+  {
+    "id": 387,
+    "palavra_civil": "Carne bovina",
+    "palavra_infiltrado": "Carne suína"
+  },
+  {
+    "id": 388,
+    "palavra_civil": "Peixe",
+    "palavra_infiltrado": "Frango"
+  },
+  {
+    "id": 389,
+    "palavra_civil": "Salmão",
+    "palavra_infiltrado": "Atum"
+  },
+  {
+    "id": 390,
+    "palavra_civil": "Camarão",
+    "palavra_infiltrado": "Lula"
+  },
+  {
+    "id": 391,
+    "palavra_civil": "Batata",
+    "palavra_infiltrado": "Mandioca"
+  },
+  {
+    "id": 392,
+    "palavra_civil": "Milho",
+    "palavra_infiltrado": "Ervilha"
+  },
+  {
+    "id": 393,
+    "palavra_civil": "Pipoca",
+    "palavra_infiltrado": "Milho cozido"
+  },
+  {
+    "id": 394,
+    "palavra_civil": "Arroz",
+    "palavra_infiltrado": "Cuscuz"
+  },
+  {
+    "id": 395,
+    "palavra_civil": "Farofa",
+    "palavra_infiltrado": "Cuscuz"
+  },
+  {
+    "id": 396,
+    "palavra_civil": "Feijoada",
+    "palavra_infiltrado": "Dobradinha"
+  },
+  {
+    "id": 397,
+    "palavra_civil": "Caldo",
+    "palavra_infiltrado": "Sopa"
+  },
+  {
+    "id": 398,
+    "palavra_civil": "Sopa",
+    "palavra_infiltrado": "Ensopado"
+  },
+  {
+    "id": 399,
+    "palavra_civil": "Pudim",
+    "palavra_infiltrado": "Flan"
+  },
+  {
+    "id": 400,
+    "palavra_civil": "Biscoito",
+    "palavra_infiltrado": "Bolacha"
+  },
+  {
+    "id": 401,
+    "palavra_civil": "Futebol",
+    "palavra_infiltrado": "Futsal"
+  },
+  {
+    "id": 402,
+    "palavra_civil": "Basquete",
+    "palavra_infiltrado": "Handebol"
+  },
+  {
+    "id": 403,
+    "palavra_civil": "Vôlei",
+    "palavra_infiltrado": "Beach Tennis"
+  },
+  {
+    "id": 404,
+    "palavra_civil": "Tênis",
+    "palavra_infiltrado": "Padel"
+  },
+  {
+    "id": 405,
+    "palavra_civil": "Boxe",
+    "palavra_infiltrado": "MMA"
+  },
+  {
+    "id": 406,
+    "palavra_civil": "Natação",
+    "palavra_infiltrado": "Polo aquático"
+  },
+  {
+    "id": 407,
+    "palavra_civil": "Atletismo",
+    "palavra_infiltrado": "Ginástica"
+  },
+  {
+    "id": 408,
+    "palavra_civil": "Ciclismo",
+    "palavra_infiltrado": "Motociclismo"
+  },
+  {
+    "id": 409,
+    "palavra_civil": "Surf",
+    "palavra_infiltrado": "Skate"
+  },
+  {
+    "id": 410,
+    "palavra_civil": "Fórmula 1",
+    "palavra_infiltrado": "MotoGP"
+  },
+  {
+    "id": 411,
+    "palavra_civil": "Golfe",
+    "palavra_infiltrado": "Tênis"
+  },
+  {
+    "id": 412,
+    "palavra_civil": "Beisebol",
+    "palavra_infiltrado": "Críquete"
+  },
+  {
+    "id": 413,
+    "palavra_civil": "Judô",
+    "palavra_infiltrado": "Jiu-jitsu"
+  },
+  {
+    "id": 414,
+    "palavra_civil": "Esgrima",
+    "palavra_infiltrado": "Kendo"
+  },
+  {
+    "id": 415,
+    "palavra_civil": "Snowboard",
+    "palavra_infiltrado": "Esqui"
+  },
+  {
+    "id": 416,
+    "palavra_civil": "Vôlei",
+    "palavra_infiltrado": "Handebol"
+  },
+  {
+    "id": 417,
+    "palavra_civil": "Rugby",
+    "palavra_infiltrado": "Futebol americano"
+  },
+  {
+    "id": 418,
+    "palavra_civil": "Corrida",
+    "palavra_infiltrado": "Caminhada"
+  },
+  {
+    "id": 419,
+    "palavra_civil": "Hipismo",
+    "palavra_infiltrado": "Polo"
+  },
+  {
+    "id": 420,
+    "palavra_civil": "Karatê",
+    "palavra_infiltrado": "Taekwondo"
+  },
+  {
+    "id": 421,
+    "palavra_civil": "Badminton",
+    "palavra_infiltrado": "Tênis"
+  },
+  {
+    "id": 422,
+    "palavra_civil": "Tênis de mesa",
+    "palavra_infiltrado": "Badminton"
+  },
+  {
+    "id": 423,
+    "palavra_civil": "Triatlo",
+    "palavra_infiltrado": "Pentatlo"
+  },
+  {
+    "id": 424,
+    "palavra_civil": "Maratona",
+    "palavra_infiltrado": "Corrida"
+  },
+  {
+    "id": 425,
+    "palavra_civil": "Salto em altura",
+    "palavra_infiltrado": "Salto com vara"
+  },
+  {
+    "id": 426,
+    "palavra_civil": "Salto em distância",
+    "palavra_infiltrado": "Salto triplo"
+  },
+  {
+    "id": 427,
+    "palavra_civil": "Arremesso de peso",
+    "palavra_infiltrado": "Lançamento de dardo"
+  },
+  {
+    "id": 428,
+    "palavra_civil": "Luta livre",
+    "palavra_infiltrado": "Wrestling"
+  },
+  {
+    "id": 429,
+    "palavra_civil": "Muay Thai",
+    "palavra_infiltrado": "Kickboxing"
+  },
+  {
+    "id": 430,
+    "palavra_civil": "Capoeira",
+    "palavra_infiltrado": "Karatê"
+  },
+  {
+    "id": 431,
+    "palavra_civil": "Dança esportiva",
+    "palavra_infiltrado": "Ginástica artística"
+  },
+  {
+    "id": 432,
+    "palavra_civil": "Ginástica artística",
+    "palavra_infiltrado": "Ginástica rítmica"
+  },
+  {
+    "id": 433,
+    "palavra_civil": "Patinação",
+    "palavra_infiltrado": "Skate"
+  },
+  {
+    "id": 434,
+    "palavra_civil": "Hóquei",
+    "palavra_infiltrado": "Lacrosse"
+  },
+  {
+    "id": 435,
+    "palavra_civil": "Hóquei no gelo",
+    "palavra_infiltrado": "Hóquei de campo"
+  },
+  {
+    "id": 436,
+    "palavra_civil": "Polo aquático",
+    "palavra_infiltrado": "Natação"
+  },
+  {
+    "id": 437,
+    "palavra_civil": "Canoagem",
+    "palavra_infiltrado": "Remo"
+  },
+  {
+    "id": 438,
+    "palavra_civil": "Surfe",
+    "palavra_infiltrado": "Bodyboard"
+  },
+  {
+    "id": 439,
+    "palavra_civil": "Windsurf",
+    "palavra_infiltrado": "Kitesurf"
+  },
+  {
+    "id": 440,
+    "palavra_civil": "Escalada",
+    "palavra_infiltrado": "Alpinismo"
+  },
+  {
+    "id": 441,
+    "palavra_civil": "Montanhismo",
+    "palavra_infiltrado": "Escalada"
+  },
+  {
+    "id": 442,
+    "palavra_civil": "Boliche",
+    "palavra_infiltrado": "Sinuca"
+  },
+  {
+    "id": 443,
+    "palavra_civil": "Sinuca",
+    "palavra_infiltrado": "Bilhar"
+  },
+  {
+    "id": 444,
+    "palavra_civil": "Dardos",
+    "palavra_infiltrado": "Boliche"
+  },
+  {
+    "id": 445,
+    "palavra_civil": "Arco e flecha",
+    "palavra_infiltrado": "Esgrima"
+  },
+  {
+    "id": 446,
+    "palavra_civil": "Automobilismo",
+    "palavra_infiltrado": "Motociclismo"
+  },
+  {
+    "id": 447,
+    "palavra_civil": "Rally",
+    "palavra_infiltrado": "Fórmula 1"
+  },
+  {
+    "id": 448,
+    "palavra_civil": "Kart",
+    "palavra_infiltrado": "Fórmula 1"
+  },
+  {
+    "id": 449,
+    "palavra_civil": "Vela",
+    "palavra_infiltrado": "Canoagem"
+  },
+  {
+    "id": 450,
+    "palavra_civil": "Pesca esportiva",
+    "palavra_infiltrado": "Caiaque"
+  },
+  {
+    "id": 451,
+    "palavra_civil": "Praia",
+    "palavra_infiltrado": "Piscina"
+  },
+  {
+    "id": 452,
+    "palavra_civil": "Floresta",
+    "palavra_infiltrado": "Selva"
+  },
+  {
+    "id": 453,
+    "palavra_civil": "Montanha",
+    "palavra_infiltrado": "Colina"
+  },
+  {
+    "id": 454,
+    "palavra_civil": "Ilha",
+    "palavra_infiltrado": "Península"
+  },
+  {
+    "id": 455,
+    "palavra_civil": "Deserto",
+    "palavra_infiltrado": "Savana"
+  },
+  {
+    "id": 456,
+    "palavra_civil": "Castelo",
+    "palavra_infiltrado": "Palácio"
+  },
+  {
+    "id": 457,
+    "palavra_civil": "Shopping",
+    "palavra_infiltrado": "Mercado"
+  },
+  {
+    "id": 458,
+    "palavra_civil": "Escola",
+    "palavra_infiltrado": "Universidade"
+  },
+  {
+    "id": 459,
+    "palavra_civil": "Parque",
+    "palavra_infiltrado": "Praça"
+  },
+  {
+    "id": 460,
+    "palavra_civil": "Aeroporto",
+    "palavra_infiltrado": "Rodoviária"
+  },
+  {
+    "id": 461,
+    "palavra_civil": "Estádio",
+    "palavra_infiltrado": "Arena"
+  },
+  {
+    "id": 462,
+    "palavra_civil": "Fazenda",
+    "palavra_infiltrado": "Sítio"
+  },
+  {
+    "id": 463,
+    "palavra_civil": "Museu",
+    "palavra_infiltrado": "Galeria"
+  },
+  {
+    "id": 464,
+    "palavra_civil": "Igreja",
+    "palavra_infiltrado": "Catedral"
+  },
+  {
+    "id": 465,
+    "palavra_civil": "Cemitério",
+    "palavra_infiltrado": "Mausoléu"
+  },
+  {
+    "id": 466,
+    "palavra_civil": "Hospital",
+    "palavra_infiltrado": "Clínica"
+  },
+  {
+    "id": 467,
+    "palavra_civil": "Zoológico",
+    "palavra_infiltrado": "Aquário"
+  },
+  {
+    "id": 468,
+    "palavra_civil": "Biblioteca",
+    "palavra_infiltrado": "Livraria"
+  },
+  {
+    "id": 469,
+    "palavra_civil": "Acampamento",
+    "palavra_infiltrado": "Camping"
+  },
+  {
+    "id": 470,
+    "palavra_civil": "Restaurante",
+    "palavra_infiltrado": "Lanchonete"
+  },
+  {
+    "id": 471,
+    "palavra_civil": "Hotel",
+    "palavra_infiltrado": "Pousada"
+  },
+  {
+    "id": 472,
+    "palavra_civil": "Casa",
+    "palavra_infiltrado": "Apartamento"
+  },
+  {
+    "id": 473,
+    "palavra_civil": "Prédio",
+    "palavra_infiltrado": "Condomínio"
+  },
+  {
+    "id": 474,
+    "palavra_civil": "Praça",
+    "palavra_infiltrado": "Parque"
+  },
+  {
+    "id": 475,
+    "palavra_civil": "Rua",
+    "palavra_infiltrado": "Avenida"
+  },
+  {
+    "id": 476,
+    "palavra_civil": "Estrada",
+    "palavra_infiltrado": "Rodovia"
+  },
+  {
+    "id": 477,
+    "palavra_civil": "Ponte",
+    "palavra_infiltrado": "Viaduto"
+  },
+  {
+    "id": 478,
+    "palavra_civil": "Túnel",
+    "palavra_infiltrado": "Metrô"
+  },
+  {
+    "id": 479,
+    "palavra_civil": "Estação",
+    "palavra_infiltrado": "Terminal"
+  },
+  {
+    "id": 480,
+    "palavra_civil": "Porto",
+    "palavra_infiltrado": "Marina"
+  },
+  {
+    "id": 481,
+    "palavra_civil": "Farol",
+    "palavra_infiltrado": "Torre"
+  },
+  {
+    "id": 482,
+    "palavra_civil": "Cachoeira",
+    "palavra_infiltrado": "Lago"
+  },
+  {
+    "id": 483,
+    "palavra_civil": "Rio",
+    "palavra_infiltrado": "Lago"
+  },
+  {
+    "id": 484,
+    "palavra_civil": "Mar",
+    "palavra_infiltrado": "Oceano"
+  },
+  {
+    "id": 485,
+    "palavra_civil": "Lago",
+    "palavra_infiltrado": "Represa"
+  },
+  {
+    "id": 486,
+    "palavra_civil": "Vulcão",
+    "palavra_infiltrado": "Montanha"
+  },
+  {
+    "id": 487,
+    "palavra_civil": "Caverna",
+    "palavra_infiltrado": "Gruta"
+  },
+  {
+    "id": 488,
+    "palavra_civil": "Bosque",
+    "palavra_infiltrado": "Floresta"
+  },
+  {
+    "id": 489,
+    "palavra_civil": "Jardim",
+    "palavra_infiltrado": "Parque"
+  },
+  {
+    "id": 490,
+    "palavra_civil": "Sítio",
+    "palavra_infiltrado": "Chácara"
+  },
+  {
+    "id": 491,
+    "palavra_civil": "Fazenda",
+    "palavra_infiltrado": "Ranch"
+  },
+  {
+    "id": 492,
+    "palavra_civil": "Acampamento",
+    "palavra_infiltrado": "Cabana"
+  },
+  {
+    "id": 493,
+    "palavra_civil": "Cabana",
+    "palavra_infiltrado": "Chalé"
+  },
+  {
+    "id": 494,
+    "palavra_civil": "Castelo",
+    "palavra_infiltrado": "Fortaleza"
+  },
+  {
+    "id": 495,
+    "palavra_civil": "Palácio",
+    "palavra_infiltrado": "Mansão"
+  },
+  {
+    "id": 496,
+    "palavra_civil": "Templo",
+    "palavra_infiltrado": "Igreja"
+  },
+  {
+    "id": 497,
+    "palavra_civil": "Mesquita",
+    "palavra_infiltrado": "Catedral"
+  },
+  {
+    "id": 498,
+    "palavra_civil": "Museu",
+    "palavra_infiltrado": "Centro cultural"
+  },
+  {
+    "id": 499,
+    "palavra_civil": "Teatro",
+    "palavra_infiltrado": "Auditório"
+  },
+  {
+    "id": 500,
+    "palavra_civil": "Cinema",
+    "palavra_infiltrado": "Drive-in"
+  },
+  {
+    "id": 501,
+    "palavra_civil": "Breaking Bad",
+    "palavra_infiltrado": "Better Call Saul"
+  },
+  {
+    "id": 502,
+    "palavra_civil": "Stranger Things",
+    "palavra_infiltrado": "Dark"
+  },
+  {
+    "id": 503,
+    "palavra_civil": "The Boys",
+    "palavra_infiltrado": "Invincible"
+  },
+  {
+    "id": 504,
+    "palavra_civil": "Game of Thrones",
+    "palavra_infiltrado": "House of the Dragon"
+  },
+  {
+    "id": 505,
+    "palavra_civil": "The Walking Dead",
+    "palavra_infiltrado": "Fear the Walking Dead"
+  },
+  {
+    "id": 506,
+    "palavra_civil": "Friends",
+    "palavra_infiltrado": "How I Met Your Mother"
+  },
+  {
+    "id": 507,
+    "palavra_civil": "The Office",
+    "palavra_infiltrado": "Parks and Recreation"
+  },
+  {
+    "id": 508,
+    "palavra_civil": "The Simpsons",
+    "palavra_infiltrado": "Family Guy"
+  },
+  {
+    "id": 509,
+    "palavra_civil": "Rick and Morty",
+    "palavra_infiltrado": "Futurama"
+  },
+  {
+    "id": 510,
+    "palavra_civil": "Cobra Kai",
+    "palavra_infiltrado": "Outer Banks"
+  },
+  {
+    "id": 511,
+    "palavra_civil": "Vikings",
+    "palavra_infiltrado": "The Last Kingdom"
+  },
+  {
+    "id": 512,
+    "palavra_civil": "Peaky Blinders",
+    "palavra_infiltrado": "Boardwalk Empire"
+  },
+  {
+    "id": 513,
+    "palavra_civil": "Wednesday",
+    "palavra_infiltrado": "Sabrina"
+  },
+  {
+    "id": 514,
+    "palavra_civil": "The Witcher",
+    "palavra_infiltrado": "Shadow and Bone"
+  },
+  {
+    "id": 515,
+    "palavra_civil": "Lost",
+    "palavra_infiltrado": "Prison Break"
+  },
+  {
+    "id": 516,
+    "palavra_civil": "The Flash",
+    "palavra_infiltrado": "Arrow"
+  },
+  {
+    "id": 517,
+    "palavra_civil": "Supernatural",
+    "palavra_infiltrado": "The Vampire Diaries"
+  },
+  {
+    "id": 518,
+    "palavra_civil": "The Mandalorian",
+    "palavra_infiltrado": "Andor"
+  },
+  {
+    "id": 519,
+    "palavra_civil": "Loki",
+    "palavra_infiltrado": "WandaVision"
+  },
+  {
+    "id": 520,
+    "palavra_civil": "Dexter",
+    "palavra_infiltrado": "You"
+  },
+  {
+    "id": 521,
+    "palavra_civil": "House",
+    "palavra_infiltrado": "Grey's Anatomy"
+  },
+  {
+    "id": 522,
+    "palavra_civil": "The Good Doctor",
+    "palavra_infiltrado": "New Amsterdam"
+  },
+  {
+    "id": 523,
+    "palavra_civil": "Suits",
+    "palavra_infiltrado": "Billions"
+  },
+  {
+    "id": 524,
+    "palavra_civil": "The Crown",
+    "palavra_infiltrado": "Downton Abbey"
+  },
+  {
+    "id": 525,
+    "palavra_civil": "Bridgerton",
+    "palavra_infiltrado": "The Gilded Age"
+  },
+  {
+    "id": 526,
+    "palavra_civil": "Euphoria",
+    "palavra_infiltrado": "Skins"
+  },
+  {
+    "id": 527,
+    "palavra_civil": "Elite",
+    "palavra_infiltrado": "Control Z"
+  },
+  {
+    "id": 528,
+    "palavra_civil": "La Casa de Papel",
+    "palavra_infiltrado": "Vis a Vis"
+  },
+  {
+    "id": 529,
+    "palavra_civil": "Narcos",
+    "palavra_infiltrado": "El Chapo"
+  },
+  {
+    "id": 530,
+    "palavra_civil": "Ozark",
+    "palavra_infiltrado": "Narcos"
+  },
+  {
+    "id": 531,
+    "palavra_civil": "The Last of Us",
+    "palavra_infiltrado": "Fallout"
+  },
+  {
+    "id": 532,
+    "palavra_civil": "Black Mirror",
+    "palavra_infiltrado": "Love Death + Robots"
+  },
+  {
+    "id": 533,
+    "palavra_civil": "Westworld",
+    "palavra_infiltrado": "Black Mirror"
+  },
+  {
+    "id": 534,
+    "palavra_civil": "Lost",
+    "palavra_infiltrado": "The 100"
+  },
+  {
+    "id": 535,
+    "palavra_civil": "Prison Break",
+    "palavra_infiltrado": "La Casa de Papel"
+  },
+  {
+    "id": 536,
+    "palavra_civil": "Mr. Robot",
+    "palavra_infiltrado": "Black Mirror"
+  },
+  {
+    "id": 537,
+    "palavra_civil": "Sherlock",
+    "palavra_infiltrado": "Lupin"
+  },
+  {
+    "id": 538,
+    "palavra_civil": "House of the Dragon",
+    "palavra_infiltrado": "The Witcher"
+  },
+  {
+    "id": 539,
+    "palavra_civil": "The Boys",
+    "palavra_infiltrado": "Gen V"
+  },
+  {
+    "id": 540,
+    "palavra_civil": "Invincible",
+    "palavra_infiltrado": "The Boys"
+  },
+  {
+    "id": 541,
+    "palavra_civil": "One Piece",
+    "palavra_infiltrado": "Naruto"
+  },
+  {
+    "id": 542,
+    "palavra_civil": "Naruto",
+    "palavra_infiltrado": "Bleach"
+  },
+  {
+    "id": 543,
+    "palavra_civil": "Dragon Ball",
+    "palavra_infiltrado": "One Piece"
+  },
+  {
+    "id": 544,
+    "palavra_civil": "Demon Slayer",
+    "palavra_infiltrado": "Jujutsu Kaisen"
+  },
+  {
+    "id": 545,
+    "palavra_civil": "Attack on Titan",
+    "palavra_infiltrado": "Demon Slayer"
+  },
+  {
+    "id": 546,
+    "palavra_civil": "Death Note",
+    "palavra_infiltrado": "Code Geass"
+  },
+  {
+    "id": 547,
+    "palavra_civil": "Arcane",
+    "palavra_infiltrado": "Cyberpunk: Edgerunners"
+  },
+  {
+    "id": 548,
+    "palavra_civil": "The Umbrella Academy",
+    "palavra_infiltrado": "Doom Patrol"
+  },
+  {
+    "id": 549,
+    "palavra_civil": "Titans",
+    "palavra_infiltrado": "The Flash"
+  },
+  {
+    "id": 550,
+    "palavra_civil": "Smallville",
+    "palavra_infiltrado": "Superman & Lois"
+  },
+  {
+    "id": 551,
+    "palavra_civil": "Titanic",
+    "palavra_infiltrado": "Pearl Harbor"
+  },
+  {
+    "id": 552,
+    "palavra_civil": "Avatar",
+    "palavra_infiltrado": "Duna"
+  },
+  {
+    "id": 553,
+    "palavra_civil": "Matrix",
+    "palavra_infiltrado": "Inception"
+  },
+  {
+    "id": 554,
+    "palavra_civil": "Batman",
+    "palavra_infiltrado": "Superman"
+  },
+  {
+    "id": 555,
+    "palavra_civil": "Homem de Ferro",
+    "palavra_infiltrado": "Capitão América"
+  },
+  {
+    "id": 556,
+    "palavra_civil": "Jurassic Park",
+    "palavra_infiltrado": "Jurassic World"
+  },
+  {
+    "id": 557,
+    "palavra_civil": "Toy Story",
+    "palavra_infiltrado": "Monstros S.A."
+  },
+  {
+    "id": 558,
+    "palavra_civil": "Shrek",
+    "palavra_infiltrado": "Madagascar"
+  },
+  {
+    "id": 559,
+    "palavra_civil": "Frozen",
+    "palavra_infiltrado": "Moana"
+  },
+  {
+    "id": 560,
+    "palavra_civil": "Vingadores",
+    "palavra_infiltrado": "Liga da Justiça"
+  },
+  {
+    "id": 561,
+    "palavra_civil": "Harry Potter",
+    "palavra_infiltrado": "Senhor dos Anéis"
+  },
+  {
+    "id": 562,
+    "palavra_civil": "Piratas do Caribe",
+    "palavra_infiltrado": "Indiana Jones"
+  },
+  {
+    "id": 563,
+    "palavra_civil": "Interestelar",
+    "palavra_infiltrado": "Gravidade"
+  },
+  {
+    "id": 564,
+    "palavra_civil": "O Poderoso Chefão",
+    "palavra_infiltrado": "Scarface"
+  },
+  {
+    "id": 565,
+    "palavra_civil": "Coringa",
+    "palavra_infiltrado": "O Cavaleiro das Trevas"
+  },
+  {
+    "id": 566,
+    "palavra_civil": "John Wick",
+    "palavra_infiltrado": "Missão Impossível"
+  },
+  {
+    "id": 567,
+    "palavra_civil": "Transformers",
+    "palavra_infiltrado": "Power Rangers"
+  },
+  {
+    "id": 568,
+    "palavra_civil": "Homem-Aranha",
+    "palavra_infiltrado": "Batman"
+  },
+  {
+    "id": 569,
+    "palavra_civil": "Deadpool",
+    "palavra_infiltrado": "Wolverine"
+  },
+  {
+    "id": 570,
+    "palavra_civil": "Esqueceram de Mim",
+    "palavra_infiltrado": "As Branquelas"
+  },
+  {
+    "id": 571,
+    "palavra_civil": "Avatar",
+    "palavra_infiltrado": "Titanic"
+  },
+  {
+    "id": 572,
+    "palavra_civil": "O Rei Leão",
+    "palavra_infiltrado": "Tarzan"
+  },
+  {
+    "id": 573,
+    "palavra_civil": "Procurando Nemo",
+    "palavra_infiltrado": "Procurando Dory"
+  },
+  {
+    "id": 574,
+    "palavra_civil": "Carros",
+    "palavra_infiltrado": "Turbo"
+  },
+  {
+    "id": 575,
+    "palavra_civil": "Ratatouille",
+    "palavra_infiltrado": "Tá Chovendo Hambúrguer"
+  },
+  {
+    "id": 576,
+    "palavra_civil": "Kung Fu Panda",
+    "palavra_infiltrado": "Como Treinar o Seu Dragão"
+  },
+  {
+    "id": 577,
+    "palavra_civil": "Os Incríveis",
+    "palavra_infiltrado": "Megamente"
+  },
+  {
+    "id": 578,
+    "palavra_civil": "Up",
+    "palavra_infiltrado": "Wall-E"
+  },
+  {
+    "id": 579,
+    "palavra_civil": "Encanto",
+    "palavra_infiltrado": "Frozen"
+  },
+  {
+    "id": 580,
+    "palavra_civil": "Moana",
+    "palavra_infiltrado": "Valente"
+  },
+  {
+    "id": 581,
+    "palavra_civil": "Aladdin",
+    "palavra_infiltrado": "Hércules"
+  },
+  {
+    "id": 582,
+    "palavra_civil": "Mulan",
+    "palavra_infiltrado": "Pocahontas"
+  },
+  {
+    "id": 583,
+    "palavra_civil": "Toy Story",
+    "palavra_infiltrado": "Carros"
+  },
+  {
+    "id": 584,
+    "palavra_civil": "Shrek",
+    "palavra_infiltrado": "O Grinch"
+  },
+  {
+    "id": 585,
+    "palavra_civil": "It",
+    "palavra_infiltrado": "A Freira"
+  },
+  {
+    "id": 586,
+    "palavra_civil": "Invocação do Mal",
+    "palavra_infiltrado": "Annabelle"
+  },
+  {
+    "id": 587,
+    "palavra_civil": "Pânico",
+    "palavra_infiltrado": "Sexta-Feira 13"
+  },
+  {
+    "id": 588,
+    "palavra_civil": "Halloween",
+    "palavra_infiltrado": "Sexta-Feira 13"
+  },
+  {
+    "id": 589,
+    "palavra_civil": "Jogos Vorazes",
+    "palavra_infiltrado": "Divergente"
+  },
+  {
+    "id": 590,
+    "palavra_civil": "Maze Runner",
+    "palavra_infiltrado": "Divergente"
+  },
+  {
+    "id": 591,
+    "palavra_civil": "Crepúsculo",
+    "palavra_infiltrado": "Diário de um Vampiro"
+  },
+  {
+    "id": 592,
+    "palavra_civil": "O Exorcista",
+    "palavra_infiltrado": "O Iluminado"
+  },
+  {
+    "id": 593,
+    "palavra_civil": "Clube da Luta",
+    "palavra_infiltrado": "Matrix"
+  },
+  {
+    "id": 594,
+    "palavra_civil": "Forrest Gump",
+    "palavra_infiltrado": "À Espera de um Milagre"
+  },
+  {
+    "id": 595,
+    "palavra_civil": "Gladiador",
+    "palavra_infiltrado": "Tróia"
+  },
+  {
+    "id": 596,
+    "palavra_civil": "300",
+    "palavra_infiltrado": "Gladiador"
+  },
+  {
+    "id": 597,
+    "palavra_civil": "Top Gun",
+    "palavra_infiltrado": "Pearl Harbor"
+  },
+  {
+    "id": 598,
+    "palavra_civil": "Rocky",
+    "palavra_infiltrado": "Creed"
+  },
+  {
+    "id": 599,
+    "palavra_civil": "Rambo",
+    "palavra_infiltrado": "Rocky"
+  },
+  {
+    "id": 600,
+    "palavra_civil": "Karate Kid",
+    "palavra_infiltrado": "Creed"
+  },
+  {
+    "id": 601,
+    "palavra_civil": "Médico",
+    "palavra_infiltrado": "Enfermeiro"
+  },
+  {
+    "id": 602,
+    "palavra_civil": "Professor",
+    "palavra_infiltrado": "Professor universitário"
+  },
+  {
+    "id": 603,
+    "palavra_civil": "Advogado",
+    "palavra_infiltrado": "Juiz"
+  },
+  {
+    "id": 604,
+    "palavra_civil": "Policial",
+    "palavra_infiltrado": "Bombeiro"
+  },
+  {
+    "id": 605,
+    "palavra_civil": "Cozinheiro",
+    "palavra_infiltrado": "Garçom"
+  },
+  {
+    "id": 606,
+    "palavra_civil": "Jornalista",
+    "palavra_infiltrado": "Repórter"
+  },
+  {
+    "id": 607,
+    "palavra_civil": "Fotógrafo",
+    "palavra_infiltrado": "Cinegrafista"
+  },
+  {
+    "id": 608,
+    "palavra_civil": "Arquiteto",
+    "palavra_infiltrado": "Engenheiro"
+  },
+  {
+    "id": 609,
+    "palavra_civil": "Programador",
+    "palavra_infiltrado": "Analista de sistemas"
+  },
+  {
+    "id": 610,
+    "palavra_civil": "Dentista",
+    "palavra_infiltrado": "Médico"
+  },
+  {
+    "id": 611,
+    "palavra_civil": "Piloto",
+    "palavra_infiltrado": "Comissário de bordo"
+  },
+  {
+    "id": 612,
+    "palavra_civil": "Mecânico",
+    "palavra_infiltrado": "Engenheiro"
+  },
+  {
+    "id": 613,
+    "palavra_civil": "Eletricista",
+    "palavra_infiltrado": "Técnico"
+  },
+  {
+    "id": 614,
+    "palavra_civil": "Veterinário",
+    "palavra_infiltrado": "Biólogo"
+  },
+  {
+    "id": 615,
+    "palavra_civil": "Ator",
+    "palavra_infiltrado": "Apresentador"
+  },
+  {
+    "id": 616,
+    "palavra_civil": "Padeiro",
+    "palavra_infiltrado": "Confeiteiro"
+  },
+  {
+    "id": 617,
+    "palavra_civil": "Garçom",
+    "palavra_infiltrado": "Bartender"
+  },
+  {
+    "id": 618,
+    "palavra_civil": "Policial",
+    "palavra_infiltrado": "Detetive"
+  },
+  {
+    "id": 619,
+    "palavra_civil": "Bombeiro",
+    "palavra_infiltrado": "Paramédico"
+  },
+  {
+    "id": 620,
+    "palavra_civil": "Designer",
+    "palavra_infiltrado": "Ilustrador"
+  },
+  {
+    "id": 621,
+    "palavra_civil": "Carpinteiro",
+    "palavra_infiltrado": "Marceneiro"
+  },
+  {
+    "id": 622,
+    "palavra_civil": "Pedreiro",
+    "palavra_infiltrado": "Mestre de obras"
+  },
+  {
+    "id": 623,
+    "palavra_civil": "Encanador",
+    "palavra_infiltrado": "Eletricista"
+  },
+  {
+    "id": 624,
+    "palavra_civil": "Jardineiro",
+    "palavra_infiltrado": "Paisagista"
+  },
+  {
+    "id": 625,
+    "palavra_civil": "Motorista",
+    "palavra_infiltrado": "Taxista"
+  },
+  {
+    "id": 626,
+    "palavra_civil": "Caminhoneiro",
+    "palavra_infiltrado": "Motorista"
+  },
+  {
+    "id": 627,
+    "palavra_civil": "Piloto",
+    "palavra_infiltrado": "Motorista"
+  },
+  {
+    "id": 628,
+    "palavra_civil": "Astronauta",
+    "palavra_infiltrado": "Piloto"
+  },
+  {
+    "id": 629,
+    "palavra_civil": "Cientista",
+    "palavra_infiltrado": "Pesquisador"
+  },
+  {
+    "id": 630,
+    "palavra_civil": "Químico",
+    "palavra_infiltrado": "Farmacêutico"
+  },
+  {
+    "id": 631,
+    "palavra_civil": "Biólogo",
+    "palavra_infiltrado": "Veterinário"
+  },
+  {
+    "id": 632,
+    "palavra_civil": "Psicólogo",
+    "palavra_infiltrado": "Psiquiatra"
+  },
+  {
+    "id": 633,
+    "palavra_civil": "Nutricionista",
+    "palavra_infiltrado": "Chef"
+  },
+  {
+    "id": 634,
+    "palavra_civil": "Fisioterapeuta",
+    "palavra_infiltrado": "Educador físico"
+  },
+  {
+    "id": 635,
+    "palavra_civil": "Contador",
+    "palavra_infiltrado": "Economista"
+  },
+  {
+    "id": 636,
+    "palavra_civil": "Economista",
+    "palavra_infiltrado": "Administrador"
+  },
+  {
+    "id": 637,
+    "palavra_civil": "Gerente",
+    "palavra_infiltrado": "Supervisor"
+  },
+  {
+    "id": 638,
+    "palavra_civil": "Secretário",
+    "palavra_infiltrado": "Assistente administrativo"
+  },
+  {
+    "id": 639,
+    "palavra_civil": "Vendedor",
+    "palavra_infiltrado": "Representante comercial"
+  },
+  {
+    "id": 640,
+    "palavra_civil": "Corretor",
+    "palavra_infiltrado": "Vendedor"
+  },
+  {
+    "id": 641,
+    "palavra_civil": "Fotógrafo",
+    "palavra_infiltrado": "Jornalista"
+  },
+  {
+    "id": 642,
+    "palavra_civil": "Modelo",
+    "palavra_infiltrado": "Ator"
+  },
+  {
+    "id": 643,
+    "palavra_civil": "Cantor",
+    "palavra_infiltrado": "Músico"
+  },
+  {
+    "id": 644,
+    "palavra_civil": "Músico",
+    "palavra_infiltrado": "Compositor"
+  },
+  {
+    "id": 645,
+    "palavra_civil": "Escritor",
+    "palavra_infiltrado": "Jornalista"
+  },
+  {
+    "id": 646,
+    "palavra_civil": "Tradutor",
+    "palavra_infiltrado": "Intérprete"
+  },
+  {
+    "id": 647,
+    "palavra_civil": "Programador",
+    "palavra_infiltrado": "Desenvolvedor"
+  },
+  {
+    "id": 648,
+    "palavra_civil": "Desenvolvedor",
+    "palavra_infiltrado": "Engenheiro de software"
+  },
+  {
+    "id": 649,
+    "palavra_civil": "Designer gráfico",
+    "palavra_infiltrado": "Web designer"
+  },
+  {
+    "id": 650,
+    "palavra_civil": "Professor",
+    "palavra_infiltrado": "Instrutor"
+  }
+]

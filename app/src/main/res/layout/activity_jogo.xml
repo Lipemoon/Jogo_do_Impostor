@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/background"
+    android:padding="24dp">
+
+    <!-- TÍTULO -->
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SUA VEZ"
+        android:textColor="@color/blue_accent"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="25dp" />
+
+    <TextView
+        android:id="@+id/txtJogador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jogador"
+        android:textColor="@color/black_dark"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/txtInstrucao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Segure o card para descobrir sua palavra"
+        android:textColor="@color/gray"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp" />
+
+    <!-- CARD -->
+
+    <TextView
+        android:id="@+id/txtCard"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_marginTop="35dp"
+        android:gravity="center"
+        android:text="SEGURE PARA VER"
+        android:textColor="@color/black_dark"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:elevation="10dp"
+        android:padding="30dp"
+        android:background="@drawable/bg_card_hidden" />
+
+    <!-- CATEGORIA -->
+
+    <TextView
+        android:id="@+id/txtCategoria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Categoria"
+        android:textColor="@color/gray"
+        android:textSize="14sp"
+        android:layout_marginTop="20dp"
+        android:visibility="gone" />
+
+    <!-- BOTÃO -->
+
+    <Button
+        android:id="@+id/btnProximo"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginTop="35dp"
+        android:text="PRÓXIMO JOGADOR"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/blue_accent"
+        android:elevation="5dp" />
+
+</LinearLayout>

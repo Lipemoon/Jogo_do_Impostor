@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+        <LinearLayout
+            android:id="@+id/main"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp">
+
+                <!-- TÍTULO -->
+
+                <TextView
+                    android:id="@+id/txtTitulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FASE FINAL"
+                    android:textColor="@color/blue_accent"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="30dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Descubra o resultado da rodada"
+                    android:textColor="@color/gray"
+                    android:textSize="14sp"
+                    android:layout_marginTop="8dp" />
+
+                <!-- QUEM COMEÇA -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_card_resultado"
+                    android:padding="24dp"
+                    android:layout_marginTop="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="PRIMEIRO A JOGAR"
+                            android:textColor="@color/gray"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/txtQuemComeca"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Quem começa"
+                            android:textColor="@color/black_dark"
+                            android:textSize="24sp"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:layout_marginTop="10dp" />
+
+                </LinearLayout>
+
+                <!-- ELIMINAÇÃO -->
+
+                <TextView
+                    android:id="@+id/txtEliminacao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Eliminação: Ninguém"
+                    android:textColor="@color/black_dark"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:background="@drawable/bg_card_resultado"
+                    android:padding="18dp"
+                    android:layout_marginTop="10dp" />
+
+                <Button
+                    android:id="@+id/btnEscolherEliminacao"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="ESCOLHER ELIMINAÇÃO"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/blue_accent"
+                    android:layout_marginTop="16dp" />
+
+                <!-- RESULTADO -->
+
+                <TextView
+                    android:id="@+id/txtResultado"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/black_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:background="@drawable/bg_card_resultado"
+                    android:padding="24dp"
+                    android:layout_marginTop="20dp" />
+
+                <!-- REVELAR -->
+
+                <Button
+                    android:id="@+id/btnRevelar"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="REVELAR IMPOSTOR"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/blue_accent"
+                    android:layout_marginTop="20dp" />
+
+                <!-- JOGAR NOVAMENTE -->
+
+                <Button
+                    android:id="@+id/btnJogarNovamente"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="JOGAR NOVAMENTE"
+                    android:textColor="@color/blue_accent"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/white"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="30dp" />
+
+        </LinearLayout>
+
+</ScrollView>
