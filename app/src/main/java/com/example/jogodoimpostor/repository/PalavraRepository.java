@@ -5,7 +5,10 @@ import android.content.SharedPreferences;
 
 import com.example.jogodoimpostor.R;
 import com.example.jogodoimpostor.model.Palavra;
+<<<<<<< HEAD
 import com.example.jogodoimpostor.model.PalavraInfiltrado;
+=======
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -20,6 +23,7 @@ import java.util.Random;
 import java.util.Set;
 
 public class PalavraRepository {
+<<<<<<< HEAD
 
     // =========================
     // MODO IMPOSTOR
@@ -45,10 +49,22 @@ public class PalavraRepository {
 
             String linha;
 
+=======
+    public List<Palavra> carregarPalavras(Context context) {
+        List<Palavra> lista = new ArrayList<>();
+
+        try {
+            InputStream is = context.getResources().openRawResource(R.raw.palavras);
+            BufferedReader reader = new BufferedReader(new InputStreamReader(is));
+            StringBuilder json = new StringBuilder();
+
+            String linha;
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c
             while ((linha = reader.readLine()) != null) {
                 json.append(linha);
             }
 
+<<<<<<< HEAD
             JSONArray array =
                     new JSONArray(json.toString());
 
@@ -75,12 +91,27 @@ public class PalavraRepository {
                 );
             }
 
+=======
+            JSONArray array = new JSONArray(json.toString());
+
+            for (int i = 0; i < array.length(); i++) {
+                JSONObject obj = array.getJSONObject(i);
+
+                int id = obj.getInt("id");
+                String palavra = obj.getString("palavra");
+                String categoria = obj.getString("categoria");
+
+                Palavra palavraNova = new Palavra(id, palavra, categoria);
+                lista.add(palavraNova);
+            }
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c
         } catch (Exception e) {
             e.printStackTrace();
         }
 
         return lista;
     }
+<<<<<<< HEAD
 
     public Palavra pegarPalavraAleatoria(Context context) {
 
@@ -178,10 +209,35 @@ public class PalavraRepository {
                     String.valueOf(p.getId())
             )) {
 
+=======
+    public Set<String> getIdsUsados(Context context) {
+        SharedPreferences prefs = context.getSharedPreferences("jogo", Context.MODE_PRIVATE);
+        return prefs.getStringSet("ids_usados", new HashSet<>());
+    }
+
+    public void salvarIdUsado(Context context, int id) {
+        SharedPreferences prefs = context.getSharedPreferences("jogo", Context.MODE_PRIVATE);
+
+        Set<String> ids = new HashSet<>(getIdsUsados(context));
+        ids.add(String.valueOf(id));
+
+        prefs.edit().putStringSet("ids_usados", ids).apply();
+    }
+
+    public Palavra pegarPalavraAleatoria(Context context) {
+        List<Palavra> todas = carregarPalavras(context);
+        Set<String> usados = getIdsUsados(context);
+
+        List<Palavra> disponiveis = new ArrayList<>();
+
+        for (Palavra p : todas) {
+            if (!usados.contains(String.valueOf(p.getId()))) {
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c
                 disponiveis.add(p);
             }
         }
 
+<<<<<<< HEAD
         // Se todas já foram utilizadas,
         // começa novamente o ciclo.
         if (disponiveis.isEmpty()) {
@@ -256,3 +312,19 @@ public class PalavraRepository {
     }
 
 }
+=======
+        if (disponiveis.isEmpty()) {
+            context.getSharedPreferences("jogo", Context.MODE_PRIVATE)
+                    .edit().remove("ids_usados").apply();
+
+            return pegarPalavraAleatoria(context);
+        }
+
+        Palavra escolhida = disponiveis.get(new Random().nextInt(disponiveis.size()));
+
+        salvarIdUsado(context, escolhida.getId());
+
+        return escolhida;
+    }
+}
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c

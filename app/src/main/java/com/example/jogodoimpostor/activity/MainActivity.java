@@ -6,9 +6,12 @@ import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ListView;
+<<<<<<< HEAD
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.TextView;
+=======
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
@@ -25,6 +28,7 @@ import java.util.ArrayList;
 public class MainActivity extends AppCompatActivity {
 
     private EditText inputNome;
+<<<<<<< HEAD
 
     private Button btnAdicionar;
     private Button btnIniciar;
@@ -40,10 +44,17 @@ public class MainActivity extends AppCompatActivity {
 
     private ArrayList<String> jogadores;
 
+=======
+    private Button btnAdicionar, btnIniciar;
+    private ListView listaJogadores;
+
+    private ArrayList<String> jogadores;
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c
     private ArrayAdapter<String> adapter;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+<<<<<<< HEAD
 
         super.onCreate(savedInstanceState);
 
@@ -234,6 +245,48 @@ public class MainActivity extends AppCompatActivity {
 
         startActivity(intent);
 
+=======
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_main);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
+
+        inputNome = findViewById(R.id.inputNome);
+        btnAdicionar = findViewById(R.id.btnAdicionar);
+        btnIniciar = findViewById(R.id.btnIniciar);
+        listaJogadores = findViewById(R.id.listaJogadores);
+
+        jogadores = new ArrayList<>();
+        adapter = new JogadorAdapter(this, jogadores);
+        listaJogadores.setAdapter(adapter);
+
+        btnAdicionar.setOnClickListener(v -> {
+            String nome = inputNome.getText().toString().trim();
+
+            if (!nome.isEmpty()) {
+                jogadores.add(nome);
+                adapter.notifyDataSetChanged();
+                inputNome.setText("");
+            } else {
+                Toast.makeText(this, "Digite um nome", Toast.LENGTH_SHORT).show();
+            }
+        });
+
+        btnIniciar.setOnClickListener(v -> {
+            if (jogadores.size() < 4) {
+                Toast.makeText(this, "Precisa de pelo menos 4 jogadores", Toast.LENGTH_SHORT).show();
+                return;
+            }
+
+            Intent intent = new Intent(MainActivity.this, JogoActivity.class);
+            intent.putStringArrayListExtra("jogadores", jogadores);
+            startActivity(intent);
+        });
+>>>>>>> fc008acf9e8b8109cbc382c2fff5f28d6c58091c
     }
 
 }
